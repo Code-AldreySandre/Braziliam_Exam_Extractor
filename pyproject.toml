@@ -1,0 +1,17 @@
+[project]
+name = "poscomp"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Aldrey Sandre",email = "165036139+Code-AldreySandre@users.noreply.github.com"}
+]
+readme = "README.md"
+requires-python = "3.12.7"
+dependencies = [
+    "pymupdf (>=1.26.0,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
