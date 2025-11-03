@@ -8,6 +8,8 @@ from pathlib import Path
 from typing import Optional
 import json
 
+from . import config
+
 
 def ensure_dir(path: Path) -> Path:
     """Garante que o diretório exista e retorna o Path."""
@@ -19,16 +21,18 @@ def ensure_dir(path: Path) -> Path:
 def resolve_default_pdf(prova: str, exam: str) -> Path:
     """Resolve o caminho padrão do PDF a partir do tipo de exame e ano/prova.
 
-    Convenção atual (padrão do repositório): Provas/{prova}/caderno_{prova}.pdf
-    O parâmetro `exam` é aceito para futuro suporte (p. ex. diferentes pastas
-    para ENEM/ENADE), mas por enquanto apenas usa a convenção acima.
+    Convenção atual (padrão do repositório): provas/{exam}/{prova}/computacao.pdf
+    O parâmetro `exam` é aceito para organizar PDFs em pastas por tipo de exame
+    (p. ex. diferentes pastas para ENEM/ENADE).
     """
     prova = str(prova)
-    # possibilidade de personalizar por exam no futuro
-    return Path(f"Provas/{prova}/caderno_{prova}.pdf")
+    exam = str(exam).lower()
+    return config.PROVAS_DIR / exam / prova / f"{config.PDF_PREFIX}.pdf"
 
 
-def safe_write_json(path: Path, data, encoding: str = "utf-8", ensure_ascii: bool = False, indent: int = 4) -> Path:
+def safe_write_json(path: Path, data, encoding: str = config.JSON_ENCODING,
+                    ensure_ascii: bool = config.JSON_ENSURE_ASCII,
+                    indent: int = config.JSON_INDENT) -> Path:
     """Escreve um objeto JSON de forma segura e retorna o Path escrito."""
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -38,4 +42,52 @@ def safe_write_json(path: Path, data, encoding: str = "utf-8", ensure_ascii: boo
 
 
 def default_output_json_name(prova: str) -> str:
-    return f"questoes_{prova}.json"
+    """Gera o nome padrão para o arquivo JSON de saída.
+
+    Args:
+        prova: O identificador da prova (geralmente o ano)
+
+    Returns:
+        O caminho padrão para o arquivo JSON no diretório configurado
+    """
+    """Mantém compatibilidade: retorna o caminho padrão para JSON com base em prova e exam
+
+    Nota: preferir usar `default_output_json_name(exam, prova)` com ambos os parâmetros.
+    """
+    ensure_dir(config.OUTPUT_DIR)
+    return str(config.OUTPUT_DIR / f"{config.JSON_PREFIX}_{prova}.json")
+
+
+def get_output_dir(exam: str, prova: str) -> Path:
+    """Retorna o diretório de saída para um exame/ano e garante que exista.
+
+    Exemplo: output/enade/2021
+    """
+    path = config.OUTPUT_DIR / str(exam).lower() / str(prova)
+    ensure_dir(path)
+    return path
+
+
+def get_images_dir(exam: str, prova: str) -> Path:
+    """Retorna o diretório de imagens para um exame/ano e garante que exista.
+
+    Exemplo: output/enade/2021/imgs
+    """
+    path = get_output_dir(exam, prova) / "imgs"
+    ensure_dir(path)
+    return path
+
+
+def default_output_json_name_for(exam: str, prova: str) -> str:
+    """Gera o caminho padrão para o arquivo JSON de saída usando exame e prova.
+
+    Args:
+        exam: nome do exame (poscomp/enem/enade)
+        prova: identificador/ano da prova
+
+    Returns:
+        Caminho completo para o arquivo JSON no diretório configurado
+    """
+    out_dir = get_output_dir(exam, prova)
+    return str(out_dir / f"{config.JSON_PREFIX}_{prova}.json")
+    return str(output_dir / f"questoes_{prova}.json")

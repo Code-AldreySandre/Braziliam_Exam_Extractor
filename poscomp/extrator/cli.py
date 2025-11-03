@@ -13,7 +13,7 @@ import logging
 from pathlib import Path
 from typing import Dict
 
-from .io import resolve_default_pdf, ensure_dir, default_output_json_name, safe_write_json
+from .io import resolve_default_pdf, ensure_dir, default_output_json_name_for, get_images_dir, safe_write_json
 
 LOGGER = logging.getLogger(__name__)
 
@@ -66,8 +66,8 @@ def run_from_cli(argv=None):
                         help="Ano da prova (ex: 2022)")
     parser.add_argument("--pdf", default=None,
                         help="Caminho para o arquivo PDF (opcional)")
-    parser.add_argument("--out-imgs", default="imgs",
-                        help="Pasta de saída para imagens")
+    parser.add_argument("--out-imgs", default=None,
+                        help="Pasta de saída para imagens (se não informada, usa padrão por exame/ano)")
     parser.add_argument("--out-json", default=None,
                         help="Arquivo JSON de saída (opcional)")
     parser.add_argument("--verbose", action="store_true",
@@ -83,9 +83,15 @@ def run_from_cli(argv=None):
         raise SystemExit(f"Exam '{args.exam}' não suportado")
 
     pdf_path = args.pdf or str(resolve_default_pdf(args.prova, args.exam))
-    out_imgs = Path(args.out_imgs)
-    ensure_dir(out_imgs)
-    out_json = args.out_json or default_output_json_name(args.prova)
+    # Pasta de imagens: se fornecida usa a fornecida, caso contrário usa o padrão por exame/ano
+    if args.out_imgs:
+        out_imgs = Path(args.out_imgs)
+        ensure_dir(out_imgs)
+    else:
+        out_imgs = get_images_dir(args.exam, args.prova)
+
+    out_json = args.out_json or default_output_json_name_for(
+        args.exam, args.prova)
 
     LOGGER.info("Iniciando extração: exam=%s prova=%s pdf=%s",
                 args.exam, args.prova, pdf_path)
