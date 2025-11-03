@@ -1,18 +1,17 @@
-# Extrator de Prova POSCOMP
+# Extrator de Provas
 
-
-Este projeto tem como objetivo automatizar a extração de questões e imagens das provas do POSCOMP, a partir de arquivos PDF. A ferramenta organiza o conteúdo de forma estruturada, facilitando o reaproveitamento para fins educacionais e análise.
+Este projeto tem como objetivo automatizar a extração de questões e imagens de provas (POSCOMP, ENADE, ENEM), a partir de arquivos PDF. A ferramenta organiza o conteúdo de forma estruturada, facilitando o reaproveitamento para fins educacionais e análise.
 
 ## Funcionalidades
 
-- Leitura de arquivos PDF contendo provas do POSCOMP
+- Leitura de arquivos PDF de diferentes provas (POSCOMP, ENADE, ENEM)
 - Extração automática das questões com suas respectivas alternativas
 - Detecção e associação de imagens às questões correspondentes
-- Classificação das questões por área:
-  - Matemática
-  - Fundamentos da Computação
-  - Tecnologia da Computação
-- Geração de arquivos com estrutura padronizada (ex: JSON)
+- Classificação das questões por área (quando aplicável):
+  - Matemática (POSCOMP)
+  - Fundamentos da Computação (POSCOMP)
+  - Tecnologia da Computação (POSCOMP)
+- Geração de arquivos JSON organizados por exame e ano
 
 ## Tecnologias Utilizadas
 
@@ -20,11 +19,46 @@ Este projeto tem como objetivo automatizar a extração de questões e imagens d
 - Bibliotecas:
   - PyMuPDF (fitz) – leitura e análise de PDFs
   - re – uso de expressões regulares para identificação de padrões
-  - os, json – manipulação de arquivos e dados estruturados
+  - pathlib, json – manipulação de arquivos e dados estruturados
+
+## Estrutura do Projeto
+
+```
+.
+├── provas/                    # PDFs das provas (entrada)
+│   ├── poscomp/
+│   │   └── 2022/
+│   │       └── computacao.pdf
+│   ├── enade/
+│   │   └── 2021/
+│   │       └── computacao.pdf
+│   └── enem/
+│       └── 2023/
+│           └── computacao.pdf
+├── output/                    # Saída organizada por exame/ano
+│   ├── poscomp/
+│   │   └── 2022/
+│   │       ├── imgs/         # Imagens extraídas
+│   │       └── questoes.json # Questões em formato JSON
+│   └── enade/
+│       └── 2021/
+│           ├── imgs/
+│           └── questoes.json
+└── poscomp/                  # Código fonte
+    ├── exames/              # Implementação por tipo de prova
+    │   ├── poscomp.py
+    │   ├── enade.py
+    │   └── enem.py
+    └── extrator/            # Core do extrator
+        ├── base.py         # Classe base de extração
+        ├── cli.py         # Interface de linha de comando
+        ├── config.py      # Configurações (caminhos, etc)
+        ├── io.py         # Utilitários de I/O
+        └── models.py     # Modelos de dados
+
+```
 
 ## Como executar o projeto
-
-Siga os passos abaixo para executar o extrator localmente:
 
 ### 1. Clone o repositório
 
@@ -32,22 +66,82 @@ Siga os passos abaixo para executar o extrator localmente:
 git clone https://github.com/Code-AldreySandre/Extrator_de_Prova_Poscomp.git
 cd Extrator_de_Prova_Poscomp
 ```
+
 ### 2. (Opcional) Crie e ative um ambiente virtual
+
 ```bash
-python -m venv venv
-source venv/bin/activate  # No Linux/macOS
-venv\Scripts\activate     # No Windows
+python -m venv .venv
+source .venv/bin/activate  # No Linux/macOS
+.venv\Scripts\activate     # No Windows
 ```
+
 ### 3. Instale as dependências
+
 ```bash
-  pip install -r requirements.txt
+pip install -r requirements.txt
 ```
-### 4. Coloque o PDF da prova no diretório PROVA (input/)
+
+### 4. Organize os PDFs
+
+Coloque os PDFs das provas na estrutura correta:
 ```bash
-Crie um diretório input/ (caso ainda não exista) e coloque dentro dele o PDF da prova do POSCOMP que deseja extrair.
+mkdir -p provas/{poscomp,enade,enem}/2023
+# Exemplo: copie o PDF da POSCOMP 2023 para:
+cp prova_poscomp.pdf provas/poscomp/2023/computacao.pdf
 ```
-### 5. Execute o script principal
+
+### 5. Execute a extração
+
 ```bash
+# Exemplo para POSCOMP 2023
+python extrator_poscomp.py --exam poscomp --prova 2023
+
+# Exemplo para ENADE 2021 com log detalhado
+python extrator_poscomp.py --exam enade --prova 2021 --verbose
+
+# Exemplo especificando pasta de imagens personalizada
+python extrator_poscomp.py --exam enem --prova 2023 --out-imgs ./minhas_imagens
+```
+
+## Configuração
+
+As configurações do projeto estão centralizadas em `poscomp/extrator/config.py`:
+
+- `OUTPUT_DIR`: Pasta raiz onde serão salvos os JSONs e imagens (padrão: "./output")
+- `PROVAS_DIR`: Pasta onde devem estar os PDFs das provas (padrão: "./provas")
+- `JSON_PREFIX`: Prefixo dos arquivos JSON (padrão: "questoes")
+
+Para alterar os caminhos padrão, edite as constantes em `config.py`:
+
+```python
+# Diretórios base
+BASE_DIR = Path(__file__).parent.parent.parent
+PROVAS_DIR = BASE_DIR / "provas"
+OUTPUT_DIR = BASE_DIR / "output"  # Pasta onde serão salvos os JSONs
+IMAGES_DIR = BASE_DIR / "output/imgs"  # Pasta onde serão salvas as imagens
+```
+
+## Estrutura de Saída
+
+O extrator organiza os arquivos por exame e ano:
+
+1. **JSONs**: `output/{exam}/{prova}/questoes_{prova}.json`
+   - Exemplo: `output/enade/2021/questoes_2021.json`
+
+2. **Imagens**: `output/{exam}/{prova}/imgs/`
+   - Exemplo: `output/poscomp/2023/imgs/questao_1_img_1.png`
+
+## Contribuindo
+
+1. Faça um fork do projeto
+2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
+3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
+4. Push para a branch (`git push origin feature/AmazingFeature`)
+5. Abra um Pull Request
+
+## Licença
+
+Este projeto está licenciado sob a MIT License - veja o arquivo [LICENSE](LICENSE) para detalhes.
 python_extractor.py
 ```
 ## Agradecimentos
