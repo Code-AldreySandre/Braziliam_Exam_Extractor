@@ -1,4 +1,4 @@
-from .base import BaseExtractor
+from poscomp.extrator.base import BaseExtractor
 
 
 class EnemExtractor(BaseExtractor):
