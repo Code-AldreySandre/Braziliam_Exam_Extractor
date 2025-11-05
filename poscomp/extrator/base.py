@@ -107,17 +107,47 @@ class BaseExtractor:
                     "Página %d contém imagens, mas não há questões associadas.", pagina_num)
                 continue
 
+            # Ordenar questões por posição na página (assumindo que a ordem no PDF reflete a posição)
+            questoes_pag = sorted(
+                questoes_por_pagina[pagina_num], key=lambda q: q.numero)
+            imgs_processadas = set()
+
+            # Para cada imagem, encontre a questão mais próxima
             for img_index, img in enumerate(imagens, start=1):
                 xref = img[0]
+                # Retângulo da imagem na página
+                bbox = pagina.get_image_bbox(img)
+                if not bbox:
+                    continue
+
+                # Evita processar a mesma imagem mais de uma vez
+                img_key = f"{xref}_{bbox}"
+                if img_key in imgs_processadas:
+                    continue
+                imgs_processadas.add(img_key)
+
+                # Extrai e salva a imagem
                 base_im = self._doc.extract_image(xref)
                 image_bytes = base_im["image"]
                 image_ext = base_im.get("ext", "png")
 
-                for questao in questoes_por_pagina[pagina_num]:
-                    img_name = f"{self.prova_nome}_questao_{questao.numero:02d}_img_{img_index}.{image_ext}"
+                # Encontra a questão mais próxima (usando ordem do PDF como heurística)
+                # Se há mais de uma questão na página, divide as imagens entre elas
+                num_questoes = len(questoes_pag)
+                if num_questoes > 0:
+                    # Calcula o índice da questão baseado na posição vertical da imagem
+                    pos_relativa = (bbox.y0 / pagina.rect.height)  # 0 a 1
+                    idx_questao = min(
+                        int(pos_relativa * num_questoes), num_questoes - 1)
+                    questao = questoes_pag[idx_questao]
+
+                    # Salva a imagem associada à questão
+                    img_name = f"{self.prova_nome}_questao_{questao.numero:02d}_img_{len(questao.images)+1}.{image_ext}"
                     img_path = self.output_img_folder / img_name
                     img_path.write_bytes(image_bytes)
                     questao.images.append(str(img_path))
+                    LOGGER.debug(
+                        f"Imagem {img_name} associada à questão {questao.numero} (y={bbox.y0:.1f})")
 
     def salvar_questoes_json(self, questoes: List[Questao], output_json: Optional[str] = None) -> Path:
         output = Path(output_json) if output_json else Path(
