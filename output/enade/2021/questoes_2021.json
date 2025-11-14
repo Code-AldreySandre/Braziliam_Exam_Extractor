@@ -12,7 +12,9 @@
         "page_num": 5,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 2,
@@ -26,7 +28,9 @@
             "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/enade/2021/imgs/2021_questao_02_img_1.png"
         ],
         "has_images": true,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 3,
@@ -43,7 +47,9 @@
             "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/enade/2021/imgs/2021_questao_03_img_1.png"
         ],
         "has_images": true,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 4,
@@ -58,7 +64,9 @@
         "page_num": 9,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 5,
@@ -71,7 +79,9 @@
             "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/enade/2021/imgs/2021_questao_05_img_1.png"
         ],
         "has_images": true,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 6,
@@ -86,7 +96,9 @@
         "page_num": 11,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 7,
@@ -101,7 +113,9 @@
         "page_num": 12,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 8,
@@ -116,7 +130,9 @@
         "page_num": 13,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 9,
@@ -131,7 +147,9 @@
         "page_num": 19,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 11,
@@ -146,7 +164,9 @@
         "page_num": 20,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 12,
@@ -161,7 +181,9 @@
         "page_num": 21,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 13,
@@ -176,7 +198,9 @@
         "page_num": 22,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 14,
@@ -190,7 +214,9 @@
         "page_num": 23,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 15,
@@ -205,7 +231,9 @@
         "page_num": 24,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 16,
@@ -220,7 +248,9 @@
         "page_num": 25,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 17,
@@ -234,7 +264,9 @@
         "page_num": 26,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 18,
@@ -249,7 +281,9 @@
         "page_num": 27,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 19,
@@ -264,7 +298,9 @@
         "page_num": 28,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 20,
@@ -279,7 +315,9 @@
         "page_num": 29,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 21,
@@ -294,7 +332,9 @@
         "page_num": 30,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 22,
@@ -309,7 +349,9 @@
         "page_num": 31,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 23,
@@ -324,7 +366,9 @@
         "page_num": 32,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 24,
@@ -339,7 +383,9 @@
         "page_num": 33,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 25,
@@ -354,7 +400,9 @@
         "page_num": 34,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 26,
@@ -369,7 +417,9 @@
         "page_num": 35,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 27,
@@ -384,7 +434,9 @@
         "page_num": 36,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 29,
@@ -404,7 +456,9 @@
             "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/enade/2021/imgs/2021_questao_29_img_4.png"
         ],
         "has_images": true,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 30,
@@ -419,7 +473,9 @@
         "page_num": 39,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 31,
@@ -434,7 +490,9 @@
         "page_num": 40,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 32,
@@ -449,7 +507,9 @@
         "page_num": 41,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 33,
@@ -464,7 +524,9 @@
         "page_num": 42,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 34,
@@ -479,7 +541,9 @@
         "page_num": 43,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 1,
@@ -494,7 +558,9 @@
         "page_num": 44,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 3,
@@ -509,7 +575,9 @@
         "page_num": 44,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 5,
@@ -524,7 +592,9 @@
         "page_num": 44,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 7,
@@ -539,7 +609,9 @@
         "page_num": 44,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     },
     {
         "numero": 9,
@@ -554,6 +626,8 @@
         "page_num": 44,
         "images": [],
         "has_images": false,
-        "subject": null
+        "subject": null,
+        "image_description": "",
+        "has_image_description": false
     }
 ]

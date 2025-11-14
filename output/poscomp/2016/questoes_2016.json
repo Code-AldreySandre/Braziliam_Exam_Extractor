@@ -1,0 +1,1433 @@
+[
+    {
+        "numero": 1,
+        "enunciado": "Uma empresa de logística e transporte rodoviário tem três tipos de caminhões (tipo \n1, tipo 2 e tipo 3), sendo que cada caminhão tem capacidade para transportar equipamentos com 3 \ndiferentes dimensões, conforme o número de unidades correspondente, de acordo com o que está \ndescrito na tabela abaixo: \n \n \n \n \n \n \n \n \n \nA quantidade de caminhões carregados com a sua capacidade máxima que deve ser usada para \ntransportar, respectivamente, 23 equipamentos com a dimensão A, 18 equipamentos com a dimensão \nB e 20 equipamentos com a dimensão C é:",
+        "alternativas": {
+            "A": "4 caminhões do tipo 1; 7 caminhões do tipo 2 e 5 caminhões do tipo 3.",
+            "B": "5 caminhões do tipo 1; 6 caminhões do tipo 2 e 6 caminhões do tipo 3.",
+            "C": "3 caminhões do tipo 1; 7 caminhões do tipo 2 e 5 caminhões do tipo 3.",
+            "D": "1 caminhão do tipo 1; 5 caminhões do tipo 2 e 8 caminhões do tipo 3.",
+            "E": "5 caminhões do tipo 1; 7 caminhões do tipo 2 e 4 caminhões do tipo 3."
+        },
+        "page_num": 3,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [
+            {
+                "page_num": 3,
+                "bbox": [
+                    42.50400092385032,
+                    128.92999267578125,
+                    388.99578179253473,
+                    211.18999565972223
+                ],
+                "data": [
+                    [
+                        "Caminhão tipo 1",
+                        "",
+                        "",
+                        "1",
+                        "",
+                        "",
+                        "0",
+                        "",
+                        "",
+                        "1",
+                        "",
+                        ""
+                    ],
+                    [
+                        "Caminhão tipo 2",
+                        "",
+                        "",
+                        "2",
+                        "",
+                        "",
+                        "2",
+                        "",
+                        "",
+                        "1",
+                        "",
+                        ""
+                    ],
+                    [
+                        "Caminhão tipo 3",
+                        "",
+                        "",
+                        "1",
+                        "",
+                        "",
+                        "1",
+                        "",
+                        "",
+                        "2",
+                        "",
+                        ""
+                    ]
+                ],
+                "headers": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "Dimensão A",
+                    "",
+                    "",
+                    "Dimensão B",
+                    "",
+                    "",
+                    "Dimensão C",
+                    ""
+                ],
+                "rows": 3,
+                "cols": 12
+            }
+        ],
+        "has_tabelas": true,
+        "subject": "MAT"
+    },
+    {
+        "numero": 2,
+        "enunciado": "Seja a transformação linear 𝑻: ℝ𝟐→ℝ𝟐 descrita por 𝑻(x1, x2) = [1\n3\n−3\n0.5] × [x1\nx2], \na alternativa que apresenta corretamente a lei da transformação linear e a imagem de 𝑣= (−3,4) é:",
+        "alternativas": {
+            "A": "𝑻(x1, x2) = (x1 + 3x2, −3x1 + 0.5x2) assim, 𝑻(𝒗) = (9,11)",
+            "B": "𝑻(x1, x2) = (x1 −3x2, 3x1 + 0.5x2) assim, 𝑻(𝒗) = (21, −1)",
+            "C": "𝑻(x1, x2) = (x1 + 3x2, 3x1 + 0.5x2) assim, 𝑻(𝒗) = (9, −7)",
+            "D": "𝑻(x1, x2) = (x1 + 0.5x2, −3x1 + 3x2) assim, 𝑻(𝒗) = (−1,21)",
+            "E": "𝑻(x1, x2) = (−x1 + 3x2, −3x1 −0.5x2) assim, 𝑻(𝒗) = (21,11)"
+        },
+        "page_num": 3,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "MAT"
+    },
+    {
+        "numero": 3,
+        "enunciado": "Os pontos A(2,3,4), B(1,5,6) e C(4,2,3) são os vértices de um triângulo de área:",
+        "alternativas": {
+            "A": "√3 𝑐𝑚2",
+            "B": "2√3 𝑐𝑚2",
+            "C": "3√2\n2 𝑐𝑚2",
+            "D": "6√3 𝑐𝑚2",
+            "E": "3√3 𝑐𝑚2"
+        },
+        "page_num": 3,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "MAT"
+    },
+    {
+        "numero": 4,
+        "enunciado": "O ângulo entre os vetores 𝑢⃗ = (2,2,0) e 𝑣 = (0,3, −3) é:",
+        "alternativas": {
+            "A": "0°",
+            "B": "30°",
+            "C": "45°",
+            "D": "60°",
+            "E": "90° \n \n \n \n \nDimensão A \nDimensão B \nDimensão C \nCaminhão tipo 1 \n1 \n0 \n1 \nCaminhão tipo 2 \n2 \n2 \n1 \nCaminhão tipo 3 \n1 \n1 \n2"
+        },
+        "page_num": 3,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "MAT"
+    },
+    {
+        "numero": 5,
+        "enunciado": "Os valores críticos da função são:",
+        "alternativas": {
+            "A": "x=0, x=4 e x=10.",
+            "B": "x=4 e x=10.",
+            "C": "x=0, x=-4 e x=10.",
+            "D": "x=0, x=-4 e x=-10.",
+            "E": "x=0, x=4 e x=-10."
+        },
+        "page_num": 4,
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_05_img_1.png",
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_05_img_2.png"
+        ],
+        "image_description": "",
+        "has_images": true,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "MAT"
+    },
+    {
+        "numero": 6,
+        "enunciado": "Um dos métodos iterativos para determinar as raízes de uma função é o Método de \nNewton-Raphson, descrito por: \n \n \n \nPortanto, para determinar as raízes da função 𝒚= 𝒇(𝒙) = 𝒙𝟑−𝒔𝒆𝒏(𝒙), temos a descrição da \nexpressão algébrica na alternativa:",
+        "alternativas": {
+            "A": "𝑥𝑛+1 = 𝑥𝑛−\n(𝑥𝑛3−𝑠𝑒𝑛(𝑥𝑛))\n(3𝑥𝑛\n2−𝑐𝑜𝑠(𝑥𝑛))",
+            "B": "𝑥𝑛+1 = 𝑥𝑛−\n(𝑥𝑛3−𝑠𝑒𝑛(𝑥𝑛))\n(3𝑥𝑛\n2+𝑐𝑜𝑠(𝑥𝑛))",
+            "C": "𝑥𝑛+1 = 𝑥𝑛−\n(𝑥𝑛3−𝑠𝑒𝑛(𝑥𝑛))\n(𝑥𝑛2−𝑐𝑜𝑠(𝑥𝑛))",
+            "D": "𝑥𝑛+1 = 𝑥𝑛−\n(𝑥𝑛3−𝑠𝑒𝑛(𝑥𝑛))\n(3𝑥𝑛\n2−𝑠𝑒𝑛(𝑥𝑛))",
+            "E": "𝑥𝑛+1 = 𝑥𝑛−\n(𝑥𝑛3−𝑠𝑒𝑛(𝑥𝑛))\n(6𝑥𝑛\n3−𝑐𝑜𝑠(𝑥𝑛))"
+        },
+        "page_num": 4,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "MAT"
+    },
+    {
+        "numero": 7,
+        "enunciado": "A equação que representa a forma da cônica na imagem abaixo é:",
+        "alternativas": {
+            "A": "𝑥2 = 4𝑦+ 4",
+            "B": "𝑥2\n25 +\n𝑦2\n16 = 1",
+            "C": "𝑥2\n25 −\n𝑦2\n16 = 1",
+            "D": "𝑥2\n16 +\n𝑦2\n25 = 1",
+            "E": "𝑥2\n16 −\n𝑦2\n25 = 1"
+        },
+        "page_num": 5,
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_07_img_1.jpeg"
+        ],
+        "image_description": "",
+        "has_images": true,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "MAT"
+    },
+    {
+        "numero": 8,
+        "enunciado": "Assinale a alternativa que apresenta um conjunto de retas coplanares.",
+        "alternativas": {
+            "A": "𝑟: {\n𝑥= 2𝑡\n𝑦= −6 + 3𝑡\n𝑧= 1 + 4𝑡\n\n\nt,\n e 𝑠: {\n𝑥= 5 + 𝑡\n𝑦= 2 −3𝑡\n𝑧= 7 −2𝑡\n\n\nt,",
+            "B": "𝑟: {\n𝑥= 2 + 2𝑡\n𝑦= 3𝑡\n𝑧= 5 + 4𝑡\n\n\nt,\n e 𝑠: {\n𝑥= 1 + 𝑡\n𝑦= 1 −3𝑡\n𝑧= −2𝑡\n\n\nt,",
+            "C": "𝑟: {\n𝑥= 8𝑡\n𝑦= −6 + 12𝑡\n𝑧= 1 + 16𝑡\n\n\nt,\n e 𝑠: {\n𝑥= 10 + 𝑡\n𝑦= 4 −3𝑡\n𝑧= 14 −2𝑡\n\n\nt,",
+            "D": "𝑟: {\n𝑥= 1 + 2𝑡\n𝑦= 5 + 3𝑡\n𝑧= −6 + 4𝑡\n\n\nt,\n e 𝑠: {\n𝑥= 5 + 𝑡\n𝑦= 11 −3𝑡\n𝑧= 2 −2𝑡\n\n\nt,",
+            "E": "𝑟: {\n𝑥= 1 + 2𝑡\n𝑦= 5 + 3𝑡\n𝑧= −6 + 4𝑡\n\n\nt,\n e 𝑠: {\n𝑥= 2 −2𝑡\n𝑦= 3 + 6𝑡\n𝑧= 1 + 4𝑡\n\n\nt,"
+        },
+        "page_num": 5,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "MAT"
+    },
+    {
+        "numero": 9,
+        "enunciado": "A respeito das propriedades da relação definida por RAxA, para A={x  N tal que \n1 x 6}, descrita pela matriz de incidência da relação \n \n𝐴=\n[1\n0\n0\n0\n0\n0\n0\n1\n1\n0\n0\n1\n0\n1\n1\n0\n0\n1\n0\n0\n0\n1\n0\n0\n0\n1\n1\n0\n1\n1\n0\n0\n0\n0\n0\n1]\n \n \n \n \n \n para {𝑎𝑖𝑗= 0, 𝑠𝑒 (𝑖, 𝑗) ∉𝑅\n𝑎𝑖𝑗= 1, 𝑠𝑒 (𝑖, 𝑗) ∈𝑅 \n \n \né correto afirmar que essa relação é:",
+        "alternativas": {
+            "A": "Somente reflexiva.",
+            "B": "Somente simétrica.",
+            "C": "Somente transitiva.",
+            "D": "Reflexiva e simétrica, mas não é transitiva.",
+            "E": "Reflexiva e transitiva, mas não é simétrica."
+        },
+        "page_num": 6,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "MAT"
+    },
+    {
+        "numero": 10,
+        "enunciado": "A área da região limitada pelo gráfico da função 𝑓(𝑥) = −2𝑥3 e 𝑔(𝑥) = −8𝑥, conforme \ndescrito na imagem abaixo, é:",
+        "alternativas": {
+            "A": "32.",
+            "B": "24.",
+            "C": "16.",
+            "D": "8.",
+            "E": "4."
+        },
+        "page_num": 6,
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_10_img_1.png"
+        ],
+        "image_description": "",
+        "has_images": true,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "MAT"
+    },
+    {
+        "numero": 11,
+        "enunciado": "Considere a seguinte proposição Z: p->(q->r) \n \nA negação da proposição Z é logicamente equivalente à proposição:",
+        "alternativas": {
+            "A": "(p ∧ q) ∧ (~r)",
+            "B": "(p ∨ q) ∧ (~r)",
+            "C": "(~p) ∧ (~q) ∧ r",
+            "D": "(~p) ∧ ((~q) ∨ r)",
+            "E": "(~p) ∨ ((~q) ∨ r)"
+        },
+        "page_num": 6,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "MAT"
+    },
+    {
+        "numero": 12,
+        "enunciado": "Se Daniel fala dinamarquês, então eu falo inglês ou alemão. Se eu não falo alemão \ne nem inglês, então:",
+        "alternativas": {
+            "A": "Eu falo dinamarquês.",
+            "B": "Eu não falo dinamarquês.",
+            "C": "Daniel fala inglês.",
+            "D": "Daniel não fala inglês.",
+            "E": "Daniel não fala dinamarquês."
+        },
+        "page_num": 7,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "MAT"
+    },
+    {
+        "numero": 13,
+        "enunciado": "Quantas senhas de no mínimo 4 caracteres e no máximo 6 caracteres podem ser \nconstruídas quando é permitido usar as 5 vogais minúsculas do alfabeto e 10 algarismos, sendo que \no primeiro caractere da senha é, obrigatoriamente, uma vogal e que podemos repetir caracteres?",
+        "alternativas": {
+            "A": "687.656.",
+            "B": "813.375.",
+            "C": "3.796.875.",
+            "D": "4.066.875.",
+            "E": "11.390.625."
+        },
+        "page_num": 7,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "MAT"
+    },
+    {
+        "numero": 14,
+        "enunciado": "Seja A um subconjunto dos números naturais de 10 elementos. Seja R uma relação \ndefinida no produto cartesiano do conjunto das partes de A, isto é: 𝑅⊆𝒫(𝐴) × 𝒫(𝐴) onde: 𝑅= {(𝑥, 𝑦) ∈\n𝒫(𝐴) × 𝒫(𝐴) 𝑡𝑎𝑙 𝑞𝑢𝑒 𝑥∩𝑦≠∅} é correto afirmar que a relação 𝑅",
+        "alternativas": {
+            "A": "é somente uma relação de ordem.",
+            "B": "é somente uma relação de equivalência.",
+            "C": "não é relação de ordem nem de equivalência, pois a relação não é reflexiva.",
+            "D": "não é relação de ordem nem de equivalência, pois a relação não é transitiva.",
+            "E": "não é relação de ordem nem de equivalência, pois a relação não é reflexiva e não é transitiva."
+        },
+        "page_num": 7,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "MAT"
+    },
+    {
+        "numero": 15,
+        "enunciado": "Considere a seguinte proposição: Todas as métricas de avaliação foram positivas. \n \nA negação da proposição acima é logicamente equivalente à afirmação:",
+        "alternativas": {
+            "A": "Alguma métrica de avaliação foi negativa.",
+            "B": "Nenhuma métrica de avaliação foi positiva.",
+            "C": "Todas as métricas de avaliação foram negativas.",
+            "D": "Alguma métrica de avaliação foi negativa ou zero.",
+            "E": "Todas as métricas de avaliação foram negativas ou zero."
+        },
+        "page_num": 7,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "MAT"
+    },
+    {
+        "numero": 16,
+        "enunciado": "Considerando as identidades de conjuntos, se justifica a simplificação entre as \nseguintes sentenças \n \n1. (𝐴∩𝐵′) ∪(𝐶′ ∩𝐴) \n2. (𝐴∩𝐵′) ∪(𝐴∩𝐶′) \n3. 𝐴∩(𝐵′ ∪𝐶′) \n4. 𝐴∩(𝐵∩𝐶)′ \n \npelo uso, respectivamente, das propriedades:",
+        "alternativas": {
+            "A": "Associativa, comutativa e distributiva.",
+            "B": "Associativa, distributiva e Lei de De Morgan.",
+            "C": "Associativa, Lei de De Morgan e distributiva.",
+            "D": "Comutativa, distributiva e Lei de De Morgan.",
+            "E": "Comutativa, distributiva e associativa."
+        },
+        "page_num": 7,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "MAT"
+    },
+    {
+        "numero": 17,
+        "enunciado": "De quantas maneiras possíveis podemos distribuir 8 controles remotos idênticos em \n5 caixas distintas?",
+        "alternativas": {
+            "A": "17.820.",
+            "B": "6.720.",
+            "C": "2.475.",
+            "D": "1.188.",
+            "E": "495."
+        },
+        "page_num": 8,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "MAT"
+    },
+    {
+        "numero": 18,
+        "enunciado": "Um equipamento eletrônico tem dois componentes de armazenamento, A e B, que \nsão independentes. Trabalha-se com a probabilidade de falha no componente A de 20% e falha no \ncomponente B de 15%. A probabilidade de ocorrer falha, simultaneamente, nos dois componentes, é \nde:",
+        "alternativas": {
+            "A": "35%.",
+            "B": "30%.",
+            "C": "27%.",
+            "D": "12%.",
+            "E": "3%."
+        },
+        "page_num": 8,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "MAT"
+    },
+    {
+        "numero": 19,
+        "enunciado": "Quantas cadeias compostas de 16 bits possuem os 5 bits à esquerda com 00000 e \nos 4 últimos à direita com 1010, isto é, são da forma 00000_ _ _ _ _ _ _1010?",
+        "alternativas": {
+            "A": "256",
+            "B": "128",
+            "C": "91",
+            "D": "64",
+            "E": "14"
+        },
+        "page_num": 8,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "MAT"
+    },
+    {
+        "numero": 20,
+        "enunciado": "Uma empresa de desenvolvimento de aplicativos para celular pretende quantificar a \nrelação entre a idade de usuários e o número de downloads de aplicativos durante 30 dias. Assim, \nescolheu 10 clientes de sua empresa e obteve os seguintes dados: \n \nAmostra \nIdade (x) \nNº de downloads (y) \nx.y \nx2 \ny2 \n1 \n18 \n35 \n630 \n324 \n1225 \n2 \n20 \n20 \n400 \n400 \n400 \n3 \n25 \n12 \n300 \n625 \n144 \n4 \n30 \n15 \n450 \n900 \n225 \n5 \n35 \n27 \n945 \n1225 \n729 \n6 \n40 \n4 \n160 \n1600 \n16 \n7 \n45 \n12 \n540 \n2025 \n144 \n8 \n50 \n17 \n850 \n2500 \n289 \n9 \n55 \n23 \n1265 \n3025 \n529 \n10 \n60 \n10 \n600 \n3600 \n100 \nTotal (Σ) \n378 \n175 \n6140 \n16224 \n3801 \n \nQual alternativa representa a equação da Reta de Regressão, y=ax+b, para os dados coletados, onde \nx e y são as médias dos valores de x e y, e \n2\n2)\n(x\nn\nx\ny\nx\nn\nxy\na\n\n\n\n\n\n e \nx\na\ny\nb\n\n?",
+        "alternativas": {
+            "A": "𝑦= 26.7762𝑥 −0.2454",
+            "B": "𝑦= −0.2454𝑥+ 26.7762",
+            "C": "𝑦= −2.454𝑥+ 26.7762",
+            "D": "𝑦= −24.54𝑥+ 26.7762",
+            "E": "𝑦= 24.54𝑥+ 267.762"
+        },
+        "page_num": 8,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "MAT"
+    },
+    {
+        "numero": 21,
+        "enunciado": "Um algoritmo tem complexidade O(3m3 + 2mn2 + n2 + 10m + m2). Uma maneira \nsimplificada de representar a complexidade desse algoritmo é:",
+        "alternativas": {
+            "A": "O(m3 + mn2).",
+            "B": "O(m3).",
+            "C": "O(m2).",
+            "D": "O(mn2).",
+            "E": "O(m3+ n2)."
+        },
+        "page_num": 9,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 22,
+        "enunciado": "O tempo de execução T(n) de um algoritmo, em que n é o tamanho da entrada, é \ndado pela equação de recorrência T(n) = 8T(n/2)+q*n se n > 1. Dado que T(1) = p, e que p e q são \nconstantes arbitrárias, a complexidade do algoritmo é:",
+        "alternativas": {
+            "A": "O(n).",
+            "B": "O(n log n).",
+            "C": "O(n2).",
+            "D": "O(n3).",
+            "E": "O(nn)."
+        },
+        "page_num": 9,
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_22_img_1.png"
+        ],
+        "image_description": "",
+        "has_images": true,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 23,
+        "enunciado": "Considere a árvore binária da figura a seguir: \n \n \n \nOs resultados das consultas dos nós dessa árvore binária em pré-ordem e pós-ordem são, \nrespectivamente:",
+        "alternativas": {
+            "A": "(2 4 6 8 12 16) e (2 6 8 4 16 12).",
+            "B": "(12 4 2 8 6 16) e (2 4 6 8 12 16).",
+            "C": "(2 6 8 4 16 12) e (12 4 2 8 6 16).",
+            "D": "(2 4 6 8 12 16) e (12 4 2 8 6 16).",
+            "E": "(12 4 2 8 6 16) e (2 6 8 4 16 12)."
+        },
+        "page_num": 9,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 24,
+        "enunciado": "A operação de destruição de uma árvore requer um tipo de percurso em que a \nliberação de um nó é realizada apenas após todos os seus descendentes terem sido também liberados. \nSegundo essa descrição, a operação de destruição de uma árvore deve ser implementada utilizando \no percurso",
+        "alternativas": {
+            "A": "em ordem.",
+            "B": "pré-ordem.",
+            "C": "central.",
+            "D": "simétrico.",
+            "E": "pós-ordem."
+        },
+        "page_num": 9,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 25,
+        "enunciado": "Em relação ao projeto de algoritmos, relacione a Coluna 1 à Coluna 2. \n \nColuna 1 \n1. Tentativa e Erro. \n2. Divisão e Conquista. \n3. Guloso. \n4. Aproximado. \n5. Heurística. \n \nColuna 2 \n() O algoritmo decompõe o processo em um número finito de subtarefas parciais que devem ser \nexploradas exaustivamente. \n() O algoritmo divide o problema a ser resolvido em partes menores, encontra soluções para as \npartes e então combina as soluções obtidas em uma solução global. \n() O algoritmo constrói por etapas uma solução ótima. Em cada passo, após selecionar um elemento \nda entrada (o melhor), decide se ele é viável (caso em que virá a fazer parte da solução) ou não. \nApós uma sequência de decisões, uma solução para o problema é alcançada. \n() O algoritmo gera soluções cujo resultado encontra-se dentro de um limite para a razão entre a \nsolução ótima e a produzida pelo algoritmo. \n() O algoritmo pode produzir um bom resultado, ou até mesmo obter uma solução ótima, mas pode \ntambém não produzir solução nenhuma ou uma solução distante da solução ótima. \n \nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+        "alternativas": {
+            "A": "1 – 2 – 3 – 4 – 5.",
+            "B": "2 – 3 – 4 – 5 – 1.",
+            "C": "3 – 4 – 5 – 1 – 2.",
+            "D": "4 – 5 – 1 – 2 – 3.",
+            "E": "5 – 1 – 2 – 3 – 4."
+        },
+        "page_num": 10,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 26,
+        "enunciado": "Uma árvore balanceada T que armazena n chaves é uma árvore binária de pesquisa \nna qual",
+        "alternativas": {
+            "A": "a diferença entre as alturas de suas subárvores permanece constante em todo o caso, após \ninserções ou remoções de chaves.",
+            "B": "as operações de inserção e remoção de chaves em nodos internos v de T seguem um padrão linear \nde tempo de execução.",
+            "C": "a propriedade da altura/balanceamento é determinada pela extensão do caminho mais curto entre \num nodo interno v até o nodo raiz de T.",
+            "D": "a variação da altura dos nodos filhos de cada nodo interno v de T é de, no máximo, uma unidade.",
+            "E": "o tempo de execução para todas as operações fundamentais sobre cada nodo interno v de T se \nmantém constante."
+        },
+        "page_num": 10,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 27,
+        "enunciado": "Assinale a alternativa correta sobre o Paradigma de Programação Imperativo.",
+        "alternativas": {
+            "A": "É baseado na arquitetura de Von Neumann.",
+            "B": "Nos métodos e nos atributos, também são definidas as formas de relacionamento com objetos.",
+            "C": "É baseada na arquitetura MVC (Model-View-Controller).",
+            "D": "Não existem procedimentos ou funções.",
+            "E": "Fácil legibilidade e manutenibilidade."
+        },
+        "page_num": 10,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 28,
+        "enunciado": "Assinale a alternativa que apresenta o nome de uma linguagem de tipagem dinâmica.",
+        "alternativas": {
+            "A": "Java.",
+            "B": "C.",
+            "C": "Python.",
+            "D": "Pascal.",
+            "E": "C#."
+        },
+        "page_num": 10,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 29,
+        "enunciado": "A organização de arquivo Sorted File mantém registros",
+        "alternativas": {
+            "A": "armazenados em regiões indexados por uma função, enquanto a Heap file mantém registros \narmazenados em ordem da chave de busca.",
+            "B": "armazenados em ordem da chave de busca, enquanto a Hashed file mantém registros distribuídos \naleatoriamente nas páginas.",
+            "C": "distribuídos aleatoriamente nas páginas, enquanto a Hashed file mantém registros armazenados \nem regiões, indexados por uma função.",
+            "D": "armazenados em ordem da chave de busca, enquanto a Heap file mantém registros distribuídos \naleatoriamente nas páginas.",
+            "E": "distribuídos aleatoriamente nas páginas, enquanto a Heap file mantém registros armazenados em \nordem da chave de busca."
+        },
+        "page_num": 11,
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_29_img_1.png"
+        ],
+        "image_description": "",
+        "has_images": true,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 30,
+        "enunciado": "Assinale a alternativa que corresponde à saída do programa a seguir:",
+        "alternativas": {
+            "A": "x: 68, i: 67.",
+            "B": "x: 68, i: 68.",
+            "C": "x: 69, i: 68.",
+            "D": "x: 69, i: 69.",
+            "E": "x: 69, i: 70."
+        },
+        "page_num": 11,
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_30_img_1.png"
+        ],
+        "image_description": "",
+        "has_images": true,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 31,
+        "enunciado": "De acordo com o diagrama de classes UML, assinale a alternativa que se relaciona \ndiretamente com o conceito de Polimorfismo da Programação Orientada a Objetos.",
+        "alternativas": {
+            "A": "A relação entre as classes “Veículo” e “Roda”.",
+            "B": "O método “solicita_compra()” das classes “Peça” e “Veículo”.",
+            "C": "Os atributos “aro: Integer” e “cor: String” da classe “Roda”.",
+            "D": "O atributo “nome: String” da classe “Peça”.",
+            "E": "O atributo “ano: Integer” da classe “Veículo”."
+        },
+        "page_num": 11,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 32,
+        "enunciado": "A matriz de um grafo G = (V,A) contendo n vértices é uma matriz n x n de bits, em \nque A[i,j] é 1 (ou verdadeiro, no caso de booleanos) se e somente se existir um arco do vértice i para \no vértice j. Essa definição é uma:",
+        "alternativas": {
+            "A": "Matriz de adjacência para grafos não ponderados.",
+            "B": "Matriz de recorrência para grafos não ponderados.",
+            "C": "Matriz de incidência para grafos não ponderados.",
+            "D": "Matriz de adjacência para grafos ponderados.",
+            "E": "Matriz de incidência para grafos ponderados."
+        },
+        "page_num": 12,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 33,
+        "enunciado": "Assinale a alternativa correta em relação ao padrão de projeto Singleton.",
+        "alternativas": {
+            "A": "Possui apenas 2 classes.",
+            "B": "É instanciado através da chamada de um método público e estático.",
+            "C": "Possui um membro privado não estático da própria classe.",
+            "D": "Tem que ter o construtor público para funcionar.",
+            "E": "Não é um padrão de criação."
+        },
+        "page_num": 12,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 34,
+        "enunciado": "O VFS (Virtual File System) é o mecanismo que permite que chamadas de sistemas \ngenéricas possam ser executadas independentemente do sistema de arquivos usado ou do meio físico. \nEm relação aos objetos primários do VFS, analise as afirmações abaixo e assinale V, se verdadeiras, \nou F, se falsas. \n \n() Superbloco é utilizado para armazenar informações sobre um sistema de arquivos específico. \n() Inode representa um arquivo específico. Cada arquivo é representado por um inode no Sistema \nde Arquivos. \n() Dentry representa uma entrada de diretório. O objeto Dentry não corresponde a qualquer \nestrutura de dados armazenada em disco. \n \nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+        "alternativas": {
+            "A": "F – F – F.",
+            "B": "F – F – V.",
+            "C": "F – V – V.",
+            "D": "V – V – V.",
+            "E": "V – V – F."
+        },
+        "page_num": 12,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 35,
+        "enunciado": "Quanto às propriedades de cada tipo de índice, ao comparar número de entradas de \níndice e densidade, é correto afirmar que:",
+        "alternativas": {
+            "A": "O tipo de índice primário possui número de blocos no arquivo de dados e é denso.",
+            "B": "O tipo de índice agrupamento possui número de valores de campo de índice distintos e é denso.",
+            "C": "O tipo de índice secundário (chave) possui número de registros no arquivo de dados e não é denso.",
+            "D": "O tipo de índice secundário (não chave) possui número de valores de campo de índice distintos, no \ncaso de manter as próprias entradas de índice em um tamanho fixo e ter uma única entrada para \ncada valor de campo de índice, mas criar um nível de indireção extra para lidar com múltiplos \nponteiros, e, assim, esse é um índice denso.",
+            "E": "O tipo de índice secundário (não chave) possui número de registros, no caso de incluir entradas de \níndice duplicadas com um mesmo valor K(i) – um para cada valor, e, assim, é um índice denso."
+        },
+        "page_num": 12,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 36,
+        "enunciado": "A Figura (a) abaixo mostra o exemplo de um grafo não direcionado G com os pesos \nmostrados ao lado de cada aresta. Sobre a árvore T representada na Figura (b), é correto afirmar \nque:",
+        "alternativas": {
+            "A": "T representa a árvore geradora mínima do grafo da Figura (a) cujo peso total é 12. T não é única, \npois a substituição da aresta (3,5) pela aresta (2,5) produz outra árvore geradora de custo 12.",
+            "B": "T representa a árvore de caminhos mais curtos entre todos os pares de vértices do grafo da Figura \n(a). T não é única, pois a substituição da aresta (3,5) pela aresta (2,5) produz caminhos mais \ncurtos entre os mesmos pares de vértices do grafo.",
+            "C": "T representa a árvore geradora mínima do grafo da Figura (a) cujo peso total é 12. A substituição \nda aresta (3,5) pela aresta (2,4) produz uma árvore geradora máxima cujo peso total é 14.",
+            "D": "T representa a ordenação topológica do grafo da Figura (a). O peso da aresta (0,2) indica que ela \ndeve ser executada antes da aresta (2,3) e o peso da aresta (2,3) indica que ela deve ser executada \nantes da aresta (4,5) e assim sucessivamente.",
+            "E": "T representa a árvore de caminhos mais curtos do grafo da Figura (a) com origem única no vértice \n2. T não é única, pois a substituição da aresta (3,5) pela aresta (2,4) produz caminhos mais curtos \nentre todos os pares de vértices do grafo."
+        },
+        "page_num": 13,
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_36_img_1.png"
+        ],
+        "image_description": "",
+        "has_images": true,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 37,
+        "enunciado": "Em relação a Teoria dos Grafos, relacione a Coluna 1 à Coluna 2. \n \nColuna 1 \n1. Grafo Completo. \n2. Hipergrafo. \n3. Árvore Livre. \n4. Grafo Planar. \n5. Grafo não direcionado antirregular. \n \nColuna 2 \n() Grafo não direcionado, no qual todos os pares de vértices são adjacentes entre si. \n() Grafo não direcionado em que cada aresta conecta um número arbitrário de vértices, ao invés de \nconectar dois vértices apenas. \n() Grafo não direcionado acíclico e dirigido. \n() Grafo em que seu esquema pode ser traçado em um plano, de modo que duas arestas quaisquer \nse toquem, no máximo, em alguma extremidade. \n() Grafo que possui o maior número possível de graus diferentes em sua sequência. \n \nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+        "alternativas": {
+            "A": "1 – 2 – 3 – 4 – 5.",
+            "B": "2 – 3 – 4 – 5 – 1.",
+            "C": "3 – 4 – 5 – 1 – 2.",
+            "D": "4 – 5 – 1 – 2 – 3.",
+            "E": "5 – 1 – 2 – 3 – 4."
+        },
+        "page_num": 13,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 38,
+        "enunciado": "Assinale a alternativa correta a respeito do algoritmo em Java a seguir.",
+        "alternativas": {
+            "A": "Os números impressos no console variam de 0 até 100 sem repetição.",
+            "B": "Os números impressos no console variam de 0 até 101 com repetição.",
+            "C": "A classe TreeSet garante que os números não se repitam.",
+            "D": "A classe Set gera números aleatórios.",
+            "E": "Vinte e um números serão sorteados."
+        },
+        "page_num": 14,
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_38_img_1.png",
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_38_img_2.png"
+        ],
+        "image_description": "",
+        "has_images": true,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 39,
+        "enunciado": "O grafo rotulado G(r), exposto abaixo, representa qual expressão regular?",
+        "alternativas": {
+            "A": "B)",
+            "C": "D)",
+            "E": ""
+        },
+        "page_num": 14,
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_39_img_1.png",
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_39_img_2.png",
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_39_img_3.png",
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_39_img_4.png",
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_39_img_5.png",
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_39_img_6.png"
+        ],
+        "image_description": "",
+        "has_images": true,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 40,
+        "enunciado": "A linguagem, para \n0\n\nn\n e \n0\n\nm, é:",
+        "alternativas": {
+            "A": "Regular e gerada pela gramática\n\n|,\nbaA\nA\naA\nS\n\n.",
+            "B": "Sensível ao contexto e gerada pela gramática,,\naBC\nS\naSBC\nS\n\n,\nBC\nCB ,\nab\naB ,\nbb\nbB \ncc\ncC\nbc\nbC\n\n,.",
+            "C": "Recursivamente enumerável e gerada por uma gramática sem restrições nas regras de produção.",
+            "D": "Estrutura de frase e gerada por uma gramática sem restrições nas regras de produção.",
+            "E": "Livre de contexto e gerada pela gramática \n\n|,\n|,\nBb\nB\nB\naAb\nA\naaaA\nS\n\n\n."
+        },
+        "page_num": 14,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 41,
+        "enunciado": "Considere a linguagem \n}\n},\n{\n|\n{\n\n\n\nb\na\nw\nww\nL, sobre a construção e a eficiência de \nalgoritmos para aceitar L sobre uma máquina de Turing padrão e assinale a alternativa correta.",
+        "alternativas": {
+            "A": "Contar o número de símbolos. Se a contagem é feita em unário, a operação tem custo O(n). Em \nseguida, escrever a primeira metade em outra fita. Essa também é uma operação com custo O(n). \nFinalmente, a comparação pode ser feita em O(n) movimentos.",
+            "B": "Encontrar o meio da cadeia e voltar para fazer o mathc (casamento) dos símbolos. Ambas as partes \nsão feitas em O(2\nn) movimentos.",
+            "C": "Adivinhar o meio da cadeia não deterministicamente em um movimento. A correspondência leva \nO(2\nn) movimentos.",
+            "D": "Advinhar o meio da cadeia e proceder como em (a). O custo total é O(n) movimentos.",
+            "E": "Iniciar em uma das extremidades da cadeia e contar até o meio. O custo é O(2\nn)movimentos."
+        },
+        "page_num": 15,
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_41_img_1.jpeg"
+        ],
+        "image_description": "",
+        "has_images": true,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 42,
+        "enunciado": "Determine o tipo de máquina de estados finitos da figura abaixo:",
+        "alternativas": {
+            "A": "Mealy síncrona.",
+            "B": "Mealy assíncrona.",
+            "C": "Moore.",
+            "D": "Turing que sempre para.",
+            "E": "Turing."
+        },
+        "page_num": 15,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 43,
+        "enunciado": "Em relação aos circuitos digitais, analise as assertivas abaixo e assinale V, se \nverdadeiras, ou F, se falsas. \n \n() Uma porta NAND (Não-E) é equivalente a uma porta OR (OU) com as entradas e as saídas \ncomplementadas. \n() Qualquer função booleana pode ser representada utilizando somente portas NAND (Não-E) e NOR \n(Não-Ou). \n() Os índices do Mapa de Karnaugh são numerados utilizando o Código de Reed-Solomon, o que faz \ncom que as distâncias entre células horizontais e verticais difiram de exatamente um bit. \n \nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+        "alternativas": {
+            "A": "F – V – F.",
+            "B": "F – F – V.",
+            "C": "V – F – V.",
+            "D": "V – V – F.",
+            "E": "V – F – F."
+        },
+        "page_num": 15,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 44,
+        "enunciado": "A representação em complemento de dois é uma representação binária de números \ncom sinal a qual utiliza o bit mais significativo como bit de sinal, o que facilita o teste se um número \ninteiro é positivo ou negativo. \n \nDe acordo com a regra da representação em complemento de dois, a conversão do número -32658 \ncorresponde ao número:",
+        "alternativas": {
+            "A": "1000000001010001.",
+            "B": "1001001001001001.",
+            "C": "1111111100100010.",
+            "D": "1011111100010001.",
+            "E": "1000000001101110."
+        },
+        "page_num": 16,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 45,
+        "enunciado": "Algoritmos de substituição de página são importantes em sistemas operacionais que \nusam a técnica de memória virtual. Em geral, escolhe-se um algoritmo de substituição de página que \nresulte em menor taxa de falta de página (page fault). Contudo, alguns algoritmos de substituição de \npágina apresentam a anomalia de Belady (Belady’s anomaly). O que caracteriza essa anomalia é o \nfato de o número de faltas de página aumentar na medida em que o",
+        "alternativas": {
+            "A": "tempo de execução aumenta.",
+            "B": "número de páginas alocadas aumenta.",
+            "C": "número de páginas não alocadas aumenta.",
+            "D": "tempo de retenção de páginas alocadas aumenta.",
+            "E": "número de vezes que as páginas alocadas são acessadas."
+        },
+        "page_num": 16,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 46,
+        "enunciado": "Em um sistema computacional multiprocessado, onde o sistema operacional realiza \nescalonamento de tarefas do tipo preemptivo, três processos (P1, P2 e P3) compartilham recursos \n(R1, R2 e R3). Os processos P1 e P2 concorrem entre si ao acesso do recurso R1, enquanto P2 e P3 \nconcorrem entre si ao acesso dos recursos R2 e R3. Os recursos R1 e R3 são preemptíveis, ou seja, \npodem sofrer preempção; R2 é um recurso não preemptível. Todos os três processos usam o mesmo \nmecanismo de exclusão mútua para garantir acesso exclusivo em suas seções críticas. Com base \nnesse cenário, é correto afirmar que:",
+        "alternativas": {
+            "A": "Não é possível ocorrer deadlock entre os três processos.",
+            "B": "É possível ocorrer deadlock entre P1 e P2.",
+            "C": "É possível ocorrer deadlock entre P2 e P3.",
+            "D": "É possível ocorrer deadlock entre P1 e P3.",
+            "E": "É possível ocorrer deadlock com uma espera circular entre P1, P2 e P3."
+        },
+        "page_num": 16,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 47,
+        "enunciado": "Dada a função F(A,B,C,D) composta dos termos mínimos (minterm)={0, 2, 6, 8, 9, \n11, 12, 13} e dos termos não essenciais (don’t care)={5, 13}. Simplifique essa função como soma \nde produtos. O símbolo ’ representa o complemento:",
+        "alternativas": {
+            "A": "AC’+AD+A’CD’+B’C’D’",
+            "B": "AC’D’+AB’C’+ACD+A’CD’+A’B’D’",
+            "C": "AC’+AD+A’CD’+A’B’D’+BC’D",
+            "D": "ACD’+A’D+A’BC’",
+            "E": "AC’+AD’+ A’CD+ B’C’D’"
+        },
+        "page_num": 16,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 48,
+        "enunciado": "Analise as seguintes definições de pipeline de instruções simples, superescalar e \nmultithreading simultâneo: \n \nI. Pipeline instruções simples: instruções individuais que são executadas através de um pipeline de \nestágios, de maneira que, enquanto uma instrução está sendo executada em um estágio, outra \ninstrução está sendo executada em outro estágio do pipeline. \nII. Superescalar: um pipeline é construído por meio da replicação de recursos de execução, o que \npermite a execução paralela de instruções em pipelines paralelos. \nIII. Multithreading simultâneo (SMT): bancos de registros são replicados para que múltiplas threads \npossam compartilhar o uso dos recursos de pipelines. \n \nQuais estão corretas?",
+        "alternativas": {
+            "A": "Apenas I.",
+            "B": "Apenas III.",
+            "C": "Apenas I e II.",
+            "D": "Apenas II e III.",
+            "E": "I, II e III."
+        },
+        "page_num": 17,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 49,
+        "enunciado": "O protocolo MESI (conhecido também como protocolo de Illinois) é um protocolo de \ncoerência de cache e coerência de memória largamente utilizado. Quais são os quatro estados de linha \nda memória cache de acordo com o Protocolo MESI e quais seus respectivos significados?",
+        "alternativas": {
+            "A": "Ampliada: a linha da cache foi modificada (é o dobro da memória principal) e está presente em \ntoda cache. Dedicada: a linha da cache é destinada à memória principal e não está presente em \nnenhuma outra cache. Replicada: a linha da cache é replicada na memória principal e pode estar \npresente em outra cache. Finita: a linha da cache contém dados válidos apenas na memória \nprincipal.",
+            "B": "Modificada: a linha da cache foi modificada (é diferente da memória principal) e está presente \napenas nessa cache. Exclusiva: a linha da cache é igual àquela na memória principal e não está \npresente em nenhuma outra cache. Compartilhada: a linha da cache é igual àquela na memória \nprincipal e pode estar presente em outra cache. Inválida: a linha da cache não contém dados \nválidos.",
+            "C": "Ampliada: a linha da cache foi ampliada (é maior que a memória principal) e está presente em toda \ncache. Exclusiva: a linha da cache é igual àquela na memória principal e não está presente em \nnenhuma outra cache. Replicada: a linha da cache é replicada na memória principal e pode estar \npresente em outra cache. Finita: a linha da cache contém dados válidos apenas na principal e a \ncache é limitada.",
+            "D": "Modificada: a linha da cache foi duplicada (é diferente da memória principal) e está presente em \ntoda cache. Dedicada: a linha da cache é destinada à memória principal e não está presente em \nnenhuma outra cache. Compartilhada: a linha da cache é diferente da memória principal e pode \nestar presente em outra cache. Finita: a linha da cache contém dados válidos apenas na memória \nprincipal.",
+            "E": "Ampliada: a linha da cache foi modificada (é o dobro da memória principal) e está presente em \ntoda cache. Dedicada: a linha da cache é destinada à memória principal e não está presente em \nnenhuma outra cache. Replicada: a linha da cache é replicada na memória principal e pode estar \npresente em outra cache. Inválida: a linha da cache não contém dados válidos na memória \nprincipal."
+        },
+        "page_num": 17,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 50,
+        "enunciado": "Um VSNT (Veículo Submarino Não Tripulado) é usado para monitoramento de \nplataformas de petróleo marítimas. O VSNT tira uma foto a cada 1 minuto. O tamanho de cada arquivo \nde foto é padronizado em 5 kB. As fotos são armazenadas em uma partição do disco rígido do VSNT, \na qual é formatada com sistema de arquivos FAT32 e tamanho de bloco (cluster) de 4 kB. O tempo \nde missão do VSNT é de uma hora. Após o término de cada missão, as fotos são copiadas do VSNT \npara um computador, que utiliza uma partição FAT32 formatada com clusters de 8 kB. Com base \nnesse cenário, o espaço necessário no computador para armazenar todos os arquivos do VSNT em \numa missão é de:",
+        "alternativas": {
+            "A": "240 kB.",
+            "B": "300 kB.",
+            "C": "360 kB.",
+            "D": "480 kB.",
+            "E": "600 kB. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nkB: kilobyte \n1 kB = 1024 bytes"
+        },
+        "page_num": 18,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 51,
+        "enunciado": "Quanto à recuperação após falhas, é importante caracterizar os tipos de \nescalonamentos para determinar se a recuperação é possível e, em caso positivo, a complexidade do \nprocesso de recuperação. Nesse sentido, analise as assertivas abaixo sobre os tipos de \nescalonamento: \n \nI. Escalonamentos estritos são necessariamente escalonamentos seriais. \nII. Escalonamentos sem aborto em cascata são necessariamente escalonamentos estritos. \nIII. Escalonamentos não seriais são necessariamente escalonamentos com aborto em cascata. \nIV. Escalonamentos seriais são necessariamente escalonamentos recuperáveis. \n \nQuais estão corretos?",
+        "alternativas": {
+            "A": "Apenas I.",
+            "B": "Apenas IV.",
+            "C": "Apenas I e IV.",
+            "D": "Apenas II e III.",
+            "E": "Apenas II e IV."
+        },
+        "page_num": 19,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    },
+    {
+        "numero": 52,
+        "enunciado": "Considere um banco de dados para apoiar a correção das provas do POSCOMP. Sabe-\nse que há as relações CANDIDATO, QUESTAO e RESPOSTA. O atributo X da relação QUESTAO é uma \nchave estrangeira. Com base apenas nessas informações, analise as assertivas abaixo sobre a \ndefinição de restrições para essa chave estrangeira: \n \nI. Pode ter valores repetidos nas tuplas de QUESTAO. \nII. Pode ter valor nulo em algumas das tuplas de QUESTAO. \nIII. Pode referenciar, ao mesmo tempo, as relações CANDIDATO e RESPOSTA. \nIV. Pode referenciar outra chave estrangeira. \nV. Pode ter valor não nulo distinto de todos os valores presentes na chave primária da relação que \nreferencia. \n \nQuais estão corretas?",
+        "alternativas": {
+            "A": "Apenas I e II.",
+            "B": "Apenas I e III.",
+            "C": "Apenas II e V.",
+            "D": "Apenas III e IV.",
+            "E": "Apenas IV e V."
+        },
+        "page_num": 19,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    },
+    {
+        "numero": 53,
+        "enunciado": "A Empresa XYZ trabalha com reuso de software. Em um projeto de software, \ndenominado PROJETO A, a Empresa XYZ irá implementar um componente para verificar se a leitura \nde uma determinada resposta está dentro da escala Likert. A referida escala classifica algo em um \nintervalo fechado de 1 a 5. Esse componente será utilizado em todos os softwares, sempre para validar \nas respostas das questões que utilizem a referida escala. Dentro desse contexto, podemos dizer que \na atividade de teste é de fundamental importância. A célula de teste da Empresa XYZ utilizou o critério \nde análise de valor limite para efetuar os testes desse componente. A célula de teste fracionou o \ncritério em três classes. A partir da definição das classes, os dados para efetuar os testes foram \ngerados. Abaixo, é possível encontrar cinco conjuntos de dados de testes. Selecione o conjunto de \ndados que expressa a utilização do critério de análise de valor limite, critério esse estabelecido pela \ncélula de teste da Empreza XYZ.",
+        "alternativas": {
+            "A": "Dados de entrada da classe 1: 0 e 1. \nDados de entrada da classe 2: 2 e 4. \nDados de entrada da classe 3: 5 e 6.",
+            "B": "Dados de entrada da classe 1: 0 e -1. \nDados de entrada da classe 2: 2 e 4. \nDados de entrada da classe 3: 5 e -6.",
+            "C": "Dados de entrada da classe 1: 0. \nDados de entrada da classe 2: 2 e 4. \nDados de entrada da classe 3: 5 e 6.",
+            "D": "Dados de entrada da classe 1: 0. \nDados de entrada da classe 2: 3 e 4. \nDados de entrada da classe 3: 6.",
+            "E": "Dados de entrada da classe 1: 0. \nDados de entrada da classe 2: 2 e 4. \nDados de entrada da classe 3: 7."
+        },
+        "page_num": 20,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    },
+    {
+        "numero": 54,
+        "enunciado": "Qual o tempo de propagação de um pacote de comprimento L, através de um enlace \nde distância d, velocidade de propagação s e taxa de transmissão de R bps?",
+        "alternativas": {
+            "A": "L*d/(R*s).",
+            "B": "L/R.",
+            "C": "d/(s*R).",
+            "D": "s/d.",
+            "E": "d/s."
+        },
+        "page_num": 20,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    },
+    {
+        "numero": 55,
+        "enunciado": "O emprego do protocolo de bloqueio de duas fases (2PL) garante a serialização de \nescalonamentos não seriais. A variação desse protocolo que garante escalonamentos livres de impasse \n(deadlock) é denominada:",
+        "alternativas": {
+            "A": "2PL Básico.",
+            "B": "2PL Restrito.",
+            "C": "2PL Conservador.",
+            "D": "2PL Estrito.",
+            "E": "2PL Rigoroso."
+        },
+        "page_num": 20,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    },
+    {
+        "numero": 56,
+        "enunciado": "Os cinco valores fundamentais da metodologia XP são?",
+        "alternativas": {
+            "A": "Comunicação, simplicidade, feedback, coragem e respeito.",
+            "B": "Ética, capacitação, transparência, união e fidelização.",
+            "C": "Comunicação, ética, feedback, tecnologia e resultados.",
+            "D": "Liberdade, igualdade, ética, respeito e fraternidade.",
+            "E": "Comunicação, ética, união, resultados e liberdade."
+        },
+        "page_num": 21,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    },
+    {
+        "numero": 57,
+        "enunciado": "Considerando transformações geométricas em duas (2D) e três (3D) dimensões, \nanalise as assertivas abaixo: \n \nI. Coordenadas homogêneas são necessárias para representar a transformação de translação em \numa matriz. \nII. Se forem realizadas uma transformação de escala uniforme e uma de rotação em 2D, a ordem \ndas transformações alterará o resultado final. \nIII. Se forem realizadas duas transformações de rotação em 3D: uma de 90 graus em torno do eixo \nX, e outra de 90 graus em torno do eixo Z, o resultado final não será afetado pela ordem das \ntransformações. \n \nQuais estão corretas?",
+        "alternativas": {
+            "A": "Apenas I.",
+            "B": "Apenas II.",
+            "C": "Apenas III.",
+            "D": "Apenas I e III.",
+            "E": "Apenas II e III."
+        },
+        "page_num": 21,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    },
+    {
+        "numero": 58,
+        "enunciado": "Assinale a alternativa que descreve corretamente uma característica de \ntransformações de projeção.",
+        "alternativas": {
+            "A": "A projeção perspectiva preserva ângulos e medidas de objetos.",
+            "B": "Projeções isométricas não são paralelas.",
+            "C": "Em uma projeção paralela, considera-se que o centro de projeção está a uma distância determinada \ndo plano de projeção.",
+            "D": "O tamanho da projeção perspectiva de um objeto varia de forma diretamente proporcional a \ndistância desse objeto ao centro de projeção.",
+            "E": "Uma projeção perspectiva pode ser representada por uma matriz 4x4."
+        },
+        "page_num": 21,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    },
+    {
+        "numero": 59,
+        "enunciado": "No contexto de processamento de imagens, a equalização de histograma tem por \nobjetivo principal:",
+        "alternativas": {
+            "A": "Reconhecer os objetos presentes na imagem.",
+            "B": "Extrair as bordas presentes na imagem.",
+            "C": "Melhorar o contraste da imagem.",
+            "D": "Transformar a escala de cores da imagem.",
+            "E": "Eliminar ruídos na imagem."
+        },
+        "page_num": 21,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    },
+    {
+        "numero": 60,
+        "enunciado": "Em relação às características do protocolo IP, analise as afirmativas abaixo e assinale \nV, se verdadeiras, ou F, se falsas. \n \n() O protocolo IP garante a entrega de mensagens. \n() O endereçamento IP é hierárquico. \n() O protocolo IP garante que não há duplicação de pacotes. \n \nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+        "alternativas": {
+            "A": "F – V – F.",
+            "B": "F – F – V.",
+            "C": "V – F – V.",
+            "D": "V – V – F.",
+            "E": "V – F – F."
+        },
+        "page_num": 22,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    },
+    {
+        "numero": 61,
+        "enunciado": "No contexto de processamento de imagens, um filtro do tipo passa-baixa produz o \nseguinte resultado:",
+        "alternativas": {
+            "A": "Realça os detalhes da imagem, produzindo um efeito de sharpering (aumento da nitidez).",
+            "B": "Realça as propriedades geométricas da imagem a partir de máscaras pré-definidas.",
+            "C": "Suaviza as frequências dentro de um intervalo pré-determinado de valores.",
+            "D": "Suaviza a imagem atenuando as altas frequências, que correspondem às transições abruptas.",
+            "E": "Realça e suaviza de forma simultânea os componentes da imagem."
+        },
+        "page_num": 22,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    },
+    {
+        "numero": 62,
+        "enunciado": "Uma falha por omissão ocorre quando um processo",
+        "alternativas": {
+            "A": "não responde a requisições que chegam.",
+            "B": "simplesmente para prematuramente.",
+            "C": "responde muito cedo a uma requisição.",
+            "D": "responde a uma requisição que chega de modo errado.",
+            "E": "responde muito tarde a uma requisição."
+        },
+        "page_num": 22,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    },
+    {
+        "numero": 63,
+        "enunciado": "Sobre a técnica de tradução dirigida por sintaxe, é correto afirmar que:",
+        "alternativas": {
+            "A": "Uma definição dirigida por sintaxe é uma gramática livre de contexto acrescida de atributos e \nregras. Os atributos são associados às produções, e as regras aos símbolos terminais e não \nterminais da gramática.",
+            "B": "Uma definição dirigida por sintaxe é denominada definição S-atribuída quando nessa estão \nenvolvidos apenas atributos herdados.",
+            "C": "As regras semânticas só são aplicadas após a construção total da árvore sintática pelo parser do \ncompilador.",
+            "D": "Grafos de dependência são utilizados para determinar uma ordem de avaliação para as instâncias \ndos atributos de uma árvore de derivação.",
+            "E": "Sendo “S” um símbolo da gramática presente em uma árvore de derivação, um atributo sintetizado \né computado através dos valores dos atributos dos nós irmãos ou do nó pai de “S”."
+        },
+        "page_num": 22,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    },
+    {
+        "numero": 64,
+        "enunciado": "Em um sistema distribuído, a comunicação __________ entre os processos origem \ne destino ocorre quando um envio (send) é realizado. Neste caso, o processo origem é __________ \naté que a recepção (receive) correspondente seja realizada. A comunicação __________ ocorre \nquando a operação envio (send) é __________ e a transmissão da mensagem ocorre __________ \ncom o processo origem. \n \nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
+        "alternativas": {
+            "A": "síncrona – bloqueado – assíncrona – não bloqueante – em paralelo",
+            "B": "síncrona – liberado – assíncrona – bloqueado – em sequência",
+            "C": "assíncrona – liberado – síncrona – não bloqueante – em paralelo",
+            "D": "síncrona – não bloqueante – assíncrona – bloqueado – em paralelo",
+            "E": "assíncrona – bloqueado – síncrona – não bloqueante – em sequência"
+        },
+        "page_num": 23,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    },
+    {
+        "numero": 65,
+        "enunciado": "Uma rede conectada a Internet possui a máscara de sub-rede 255.255.255.0. Qual \no número máximo de computadores que a rede suporta?",
+        "alternativas": {
+            "A": "224.",
+            "B": "128.",
+            "C": "65534.",
+            "D": "256.",
+            "E": "254."
+        },
+        "page_num": 23,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    },
+    {
+        "numero": 66,
+        "enunciado": "Sobre a Lógica Fuzzy (Nebulosa), é correto afirmar que:",
+        "alternativas": {
+            "A": "Suporta os modos de raciocínio que são exatos ao invés de aproximados.",
+            "B": "Baseia-se na teoria clássica dos conjuntos que faz uso de uma condição bivalente de pertinência.",
+            "C": "Faz uso de conjuntos difusos aos quais os elementos têm graus de pertinência.",
+            "D": "Não admite tratar valores incertos que podem estar entre presentes em mais de um conjunto.",
+            "E": "Admite somente forma de lógica ternária."
+        },
+        "page_num": 23,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    },
+    {
+        "numero": 67,
+        "enunciado": "Em relação a transações e controle de concorrência, analise as afirmações abaixo e \nassinale V, se verdadeiras, ou F, se falsas. \n \n() Três estratégias alternativas são possíveis na programação da execução de uma operação em \numa transação: (1) executá-la imediatamente, (2) retardá-la ou (3) cancelá-la. \n() O controle de concorrência pessimista permite que as transações prossigam, sem qualquer forma \nde verificação, até que sejam concluídas. \n() A validação backward ocorre devido ao cancelamento repetido de uma transação que não \nconsegue ser validada no controle de concorrência. \n() O travamento de duas fases restrito usa as estratégias de executar imediatamente e retardar uma \ntransação, usando o cancelamento somente quando ocorre um impasse. \n \nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
+        "alternativas": {
+            "A": "V – F – F – V.",
+            "B": "V – V – F – F.",
+            "C": "V – F – V – F.",
+            "D": "F – V – F – V.",
+            "E": "F – F – V – V."
+        },
+        "page_num": 23,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    },
+    {
+        "numero": 68,
+        "enunciado": "Durante a análise sintática, erros podem ser detectados na sintaxe do programa \nfonte. Nesse caso, alguns compiladores podem reportar o erro e interromper a análise. Outros \nreportam o erro, mas, também, realizam uma recuperação do erro e tentam continuar a fase de \nanálise, entretanto, a fase de síntese é desativada. Nesse sentido, analise as assertivas abaixo: \n \nI. Um recuperador de erros para um analisador sintático deve informar a presença de erros de forma \nclara e recuperar-se de maneira que consiga continuar a fase de análise sem se preocupar com o \ncusto de processamento para tal atividade. \nII. O modo pânico é uma forma de recuperação de erro na qual o analisador despreza símbolos da \nentrada até que um token sincronizante seja encontrado. \nIII. Erros sintáticos incluem divergências de tipo entre operadores e operandos. \nIV. Na recuperação em nível de frase ou local, há a alteração sobre um símbolo que pode ser feita: \npela substituição, inserção ou exclusão de token de entrada. \n \nQuais estão corretas?",
+        "alternativas": {
+            "A": "Apenas I.",
+            "B": "Apenas I e III.",
+            "C": "Apenas II e IV.",
+            "D": "Apenas I, II e III.",
+            "E": "I, II, III e IV."
+        },
+        "page_num": 24,
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_68_img_1.png"
+        ],
+        "image_description": "",
+        "has_images": true,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    },
+    {
+        "numero": 69,
+        "enunciado": "No contexto de algoritmos genéticos, considerando as soluções de codificação binária \nabaixo, é correto afirmar que:",
+        "alternativas": {
+            "A": "Os cromossomos 3 e 4 foram gerados a partir dos cromossomos 1 e 2, utilizando um operador de \ncruzamento (crossover) de 5 pontos.",
+            "B": "Os cromossomos 3 e 4 foram gerados a partir dos cromossomos 1 e 2, utilizando um operador de \ncruzamento (crossover) de 1 ponto entre as posições 2 e 3 do cromossomo.",
+            "C": "O cromossomo 3 foi obtido a partir do cromossomo 1 e o cromossomo 4 foi obtido a partir do \ncromossomo 2, utilizando um operador de mutação do tipo flip nas posições 1 e 2 do cromossomo.",
+            "D": "O cromossomo 3 foi obtido a partir do cromossomo 1 e o cromossomo 4 foi obtido a partir do \ncromossomo 2, utilizando um operador de mutação do tipo flip nas posições 4 e 5 do cromossomo.",
+            "E": "Os cromossomos 3 e 4 foram gerados fazendo uma operação de simples cópia dos cromossomos 1 \ne 2."
+        },
+        "page_num": 24,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    },
+    {
+        "numero": 70,
+        "enunciado": "Na figura abaixo, você encontra 3 diagramas desenvolvidos em UML (Unified Modeling \nLanguage) utilizados em um projeto de software: o diagrama de caso de uso, o diagrama de \nsequência, representando o fluxo normal da realização do caso de uso, e, por fim, o diagrama de \nclasses. \n \n \n \n \n \nFigura – Diagramas: Caso de uso, sequência e classe. \n \n \n \n \n \nAo analisar esses diagramas, é correto afirmar que:",
+        "alternativas": {
+            "A": "Existe uma inconsistência entre os diagramas de classe e sequência.",
+            "B": "O objeto: Interface não poderia estar presente no diagrama de sequência, pois ele não possui uma \nclasse correspondente.",
+            "C": "Os diagramas estão consistentes.",
+            "D": "As trocas de mensagens, apontadas no diagrama de sequência, possuem os métodos \ncorrespondentes no diagrama de classes.",
+            "E": "O objeto candidato não pode ser “estereotipado” como ator."
+        },
+        "page_num": 25,
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_70_img_1.png",
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_70_img_2.png",
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_70_img_3.png"
+        ],
+        "image_description": "",
+        "has_images": true,
+        "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    }
+]
