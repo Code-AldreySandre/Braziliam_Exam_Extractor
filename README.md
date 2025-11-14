@@ -13,6 +13,12 @@ Este projeto tem como objetivo automatizar a extração de questões e imagens d
   - Tecnologia da Computação (POSCOMP)
 - Geração de arquivos JSON organizados por exame e ano
 
+### Ajustes e melhorias
+
+O projeto ainda está em desenvolvimento e as próximas atualizações serão voltadas para as seguintes tarefas:
+
+- [ ] Implementação do regex para as provas do ENEM
+
 ## Tecnologias Utilizadas
 
 - Python 3
@@ -28,13 +34,13 @@ Este projeto tem como objetivo automatizar a extração de questões e imagens d
 ├── provas/                    # PDFs das provas (entrada)
 │   ├── poscomp/
 │   │   └── 2022/
-│   │       └── computacao.pdf
+│   │       └── caderno_2022.pdf
 │   ├── enade/
 │   │   └── 2021/
-│   │       └── computacao.pdf
+│   │       └── caderno_2021.pdf
 │   └── enem/
 │       └── 2023/
-│           └── computacao.pdf
+│           └── caderno_2023.pdf
 ├── output/                    # Saída organizada por exame/ano
 │   ├── poscomp/
 │   │   └── 2022/
@@ -87,11 +93,12 @@ Coloque os PDFs das provas na estrutura correta:
 ```bash
 mkdir -p provas/{poscomp,enade,enem}/2023
 # Exemplo: copie o PDF da POSCOMP 2023 para:
-cp prova_poscomp.pdf provas/poscomp/2023/computacao.pdf
+cp caderno_2023.pdf provas/poscomp/2023/caderno_2023.pdf
 ```
 
 ### 5. Execute a extração
 
+#### Extrair uma prova específica:
 ```bash
 # Exemplo para POSCOMP 2023
 python extrator_poscomp.py --exam poscomp --prova 2023
@@ -101,6 +108,27 @@ python extrator_poscomp.py --exam enade --prova 2021 --verbose
 
 # Exemplo especificando pasta de imagens personalizada
 python extrator_poscomp.py --exam enem --prova 2023 --out-imgs ./minhas_imagens
+```
+
+#### Extrair todas as provas disponíveis:
+```bash
+# Extrair todas as provas de todos os exames
+python extrator_poscomp.py extract-all --verbose
+
+# Extrair todas as provas de um exame específico
+python extrator_poscomp.py extract-all --exam poscomp --verbose
+
+# Continuar processamento mesmo se uma prova falhar
+python extrator_poscomp.py extract-all --continue-on-error --verbose
+```
+
+#### Listar provas disponíveis:
+```bash
+# Listar todas as provas
+python extrator_poscomp.py list
+
+# Listar provas de um exame específico
+python extrator_poscomp.py list --exam enade
 ```
 
 ## Configuração
