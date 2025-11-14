@@ -6,7 +6,8 @@ from typing import Dict, List, Optional
 
 import fitz
 
-from .models import Questao
+# Use absolute import to avoid issues when the top-level script is executed
+from poscomp.extrator.models import Questao, Tabela, normalizar_espacos
 
 LOGGER = logging.getLogger(__name__)
 
@@ -56,6 +57,97 @@ class BaseExtractor:
             alternativas[letra] = texto_alt.strip()
         return alternativas
 
+    def _extrair_tabelas_da_pagina(self, pagina: fitz.Page, pagina_num: int) -> List[Tabela]:
+        """Extrai tabelas de uma página usando PyMuPDF."""
+        tabelas = []
+
+        try:
+            # Tenta detectar tabelas usando o método find_tables do PyMuPDF
+            table_finder = pagina.find_tables()
+
+            # Converte TableFinder para lista (compatível com PyMuPDF 1.23+)
+            # TableFinder é iterável mas não tem __iter__, então convertemos diretamente
+            tables = list(table_finder)
+
+            LOGGER.debug(
+                f"Buscando tabelas na página {pagina_num}: {len(tables)} encontrada(s)")
+
+            for table in tables:
+                try:
+                    # Extrai os dados da tabela
+                    table_data = table.extract()
+
+                    # Remove linhas/colunas vazias (trata None como string vazia)
+                    table_data = [[cell.strip() if cell and isinstance(cell, str) else "" for cell in row]
+                                  for row in table_data if any(cell for cell in row if cell)]
+
+                    if not table_data:
+                        continue
+
+                    # Detecta cabeçalhos (primeira linha se for diferente das outras)
+                    headers = None
+                    if len(table_data) > 1:
+                        primeira_linha = table_data[0]
+                        # Se a primeira linha tem texto e as outras têm números, assume cabeçalho
+                        if any(not cell.replace('.', '').replace('-', '').isdigit()
+                               for cell in primeira_linha if cell):
+                            headers = primeira_linha
+                            table_data = table_data[1:]
+
+                    bbox = list(table.bbox)  # [x0, y0, x1, y1]
+
+                    tabela = Tabela(
+                        page_num=pagina_num,
+                        bbox=bbox,
+                        data=table_data,
+                        headers=headers
+                    )
+                    tabelas.append(tabela)
+
+                    LOGGER.debug(
+                        f"Tabela extraída na página {pagina_num}: {len(table_data)} linhas x {len(table_data[0]) if table_data else 0} colunas")
+
+                except Exception as e:
+                    LOGGER.warning(
+                        f"Erro ao extrair tabela da página {pagina_num}: {e}")
+                    continue
+
+        except Exception as e:
+            LOGGER.debug(
+                f"Nenhuma tabela encontrada na página {pagina_num}: {e}")
+
+        return tabelas
+
+    def _associar_tabelas_a_questoes(self, questoes: List[Questao]) -> None:
+        """Associa tabelas às questões baseado na proximidade na página."""
+        questoes_por_pagina: Dict[int, List[Questao]] = {}
+        for q in questoes:
+            questoes_por_pagina.setdefault(q.page_num, []).append(q)
+
+        for i, pagina in enumerate(self._doc):
+            pagina_num = i + 1
+
+            if pagina_num not in questoes_por_pagina:
+                continue
+
+            tabelas = self._extrair_tabelas_da_pagina(pagina, pagina_num)
+            if not tabelas:
+                continue
+
+            questoes_pag = sorted(
+                questoes_por_pagina[pagina_num], key=lambda q: q.numero)
+
+            # Associa cada tabela à questão mais próxima
+            for tabela in tabelas:
+                # Por simplicidade, associa à primeira questão da página
+                # Pode ser melhorado usando coordenadas para encontrar a questão mais próxima
+                questao_mais_proxima = questoes_pag[0] if questoes_pag else None
+
+                if questao_mais_proxima:
+                    questao_mais_proxima.tabelas.append(tabela)
+                    LOGGER.debug(
+                        f"Tabela associada à questão {questao_mais_proxima.numero}")
+
     def extrair_questoes_com_paginas(self) -> List[Questao]:
         questoes: List[Questao] = []
 
@@ -87,7 +179,11 @@ class BaseExtractor:
                 questao = Questao(numero=numero, enunciado=enunciado,
                                   alternativas=alternativas, page_num=pagina_num)
                 questao.subject = self._define_nicho(numero)
+
                 questoes.append(questao)
+
+        # Após extrair todas as questões, associa tabelas
+        self._associar_tabelas_a_questoes(questoes)
 
         return questoes
 
@@ -148,6 +244,17 @@ class BaseExtractor:
                     questao.images.append(str(img_path))
                     LOGGER.debug(
                         f"Imagem {img_name} associada à questão {questao.numero} (y={bbox.y0:.1f})")
+
+                    # Não preencher descrição automática; deixar campo vazio
+                    # para ser preenchido manualmente posteriormente.
+                    # Usar campo único `image_description` (string) por questão.
+                    try:
+                        # não sobrescrever se já foi preenchido
+                        if not getattr(questao, 'image_description', None):
+                            questao.image_description = ""
+                    except Exception:
+                        # fallback seguro
+                        questao.image_description = ""
 
     def salvar_questoes_json(self, questoes: List[Questao], output_json: Optional[str] = None) -> Path:
         output = Path(output_json) if output_json else Path(
