@@ -134,7 +134,7 @@
             "B": "30°",
             "C": "45°",
             "D": "60°",
-            "E": "90° \n \n \n \n \nDimensão A \nDimensão B \nDimensão C \nCaminhão tipo 1 \n1 \n0 \n1 \nCaminhão tipo 2 \n2 \n2 \n1 \nCaminhão tipo 3 \n1 \n1 \n2"
+            "E": "90°"
         },
         "page_num": 3,
         "images": [],
@@ -157,7 +157,6 @@
         },
         "page_num": 4,
         "images": [
-            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_05_img_1.png",
             "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_05_img_2.png"
         ],
         "image_description": "",
@@ -486,11 +485,9 @@
             "E": "O(nn)."
         },
         "page_num": 9,
-        "images": [
-            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_22_img_1.png"
-        ],
+        "images": [ ],
         "image_description": "",
-        "has_images": true,
+        "has_images": false,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,
@@ -507,9 +504,11 @@
             "E": "(12 4 2 8 6 16) e (2 6 8 4 16 12)."
         },
         "page_num": 9,
-        "images": [],
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_23_img_1.png"
+        ],
         "image_description": "",
-        "has_images": false,
+        "has_images": true,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,
@@ -621,11 +620,9 @@
             "E": "distribuídos aleatoriamente nas páginas, enquanto a Heap file mantém registros armazenados em \nordem da chave de busca."
         },
         "page_num": 11,
-        "images": [
-            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_29_img_1.png"
-        ],
+        "images": [],
         "image_description": "",
-        "has_images": true,
+        "has_images": false,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,
@@ -643,7 +640,7 @@
         },
         "page_num": 11,
         "images": [
-            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_30_img_1.png"
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_29_img_1.png"
         ],
         "image_description": "",
         "has_images": true,
@@ -663,9 +660,11 @@
             "E": "O atributo “ano: Integer” da classe “Veículo”."
         },
         "page_num": 11,
-        "images": [],
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_30_img_1.png"
+        ],
         "image_description": "",
-        "has_images": false,
+        "has_images": true,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,
@@ -799,8 +798,7 @@
         },
         "page_num": 14,
         "images": [
-            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_38_img_1.png",
-            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_38_img_2.png"
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_38_img_1.png"
         ],
         "image_description": "",
         "has_images": true,
@@ -819,12 +817,12 @@
         },
         "page_num": 14,
         "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_39_img_0.png",
             "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_39_img_1.png",
             "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_39_img_2.png",
             "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_39_img_3.png",
             "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_39_img_4.png",
-            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_39_img_5.png",
-            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_39_img_6.png"
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_39_img_5.png"
         ],
         "image_description": "",
         "has_images": true,
@@ -844,9 +842,11 @@
             "E": "Livre de contexto e gerada pela gramática \n\n|,\n|,\nBb\nB\nB\naAb\nA\naaaA\nS\n\n\n."
         },
         "page_num": 14,
-        "images": [],
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_40_img_1.png"
+        ],
         "image_description": "",
-        "has_images": false,
+        "has_images": true,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,
@@ -863,11 +863,9 @@
             "E": "Iniciar em uma das extremidades da cadeia e contar até o meio. O custo é O(2\nn)movimentos."
         },
         "page_num": 15,
-        "images": [
-            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_41_img_1.jpeg"
-        ],
+        "images": [],
         "image_description": "",
-        "has_images": true,
+        "has_images": false,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,
@@ -884,9 +882,11 @@
             "E": "Turing."
         },
         "page_num": 15,
-        "images": [],
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_41_img_1.jpeg"
+        ],
         "image_description": "",
-        "has_images": false,
+        "has_images": true,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,
@@ -1033,13 +1033,13 @@
             "B": "300 kB.",
             "C": "360 kB.",
             "D": "480 kB.",
-            "E": "600 kB. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nkB: kilobyte \n1 kB = 1024 bytes"
+            "E": "600 kB."
         },
         "page_num": 18,
         "images": [],
-        "image_description": "",
+        "image_description": "kB: kilobyte \n1 kB = 1024 bytes",
         "has_images": false,
-        "has_image_description": false,
+        "has_image_description": true,
         "tabelas": [],
         "has_tabelas": false,
         "subject": "FumComp"
@@ -1379,10 +1379,10 @@
         },
         "page_num": 24,
         "images": [
-            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_68_img_1.png"
+            
         ],
         "image_description": "",
-        "has_images": true,
+        "has_images": false,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,
@@ -1399,9 +1399,11 @@
             "E": "Os cromossomos 3 e 4 foram gerados fazendo uma operação de simples cópia dos cromossomos 1 \ne 2."
         },
         "page_num": 24,
-        "images": [],
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2016/imgs/2016_questao_69_img_1.png"
+        ],
         "image_description": "",
-        "has_images": false,
+        "has_images": true,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,

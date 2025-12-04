@@ -799,11 +799,9 @@
             "E": "I, II, III, IV e V."
         },
         "page_num": 15,
-        "images": [
-            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2018/imgs/2018_questao_42_img_1.png"
-        ],
+        "images": [],
         "image_description": "",
-        "has_images": true,
+        "has_images": false,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,
@@ -821,6 +819,7 @@
         },
         "page_num": 15,
         "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2018/imgs/2018_questao_43_img_0.png",
             "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2018/imgs/2018_questao_43_img_1.png",
             "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2018/imgs/2018_questao_43_img_2.png"
         ],
@@ -949,13 +948,13 @@
     },
     {
         "numero": 50,
-        "enunciado": "Qual o número total de processos criados com a execução do programa a seguir? \nConsidere que todas as operações executadas serão realizadas com sucesso.",
+        "enunciado": "Qual o número total de processos criados com a execução do programa a seguir? \nConsidere que todas as operações executadas serão realizadas com sucesso. \nint main (void){\nunsigned long int i;\nfor(i=0; i<6;i++)\nif (fork() >= 0)\ncontinue;\nelse break;\n}",
         "alternativas": {
             "A": "Sete.",
             "B": "Oito.",
             "C": "Trinta e dois.",
             "D": "Trinta e três.",
-            "E": "Sessenta e quatro. \n \nTECNOLOGIA DA COMPUTAÇÃO"
+            "E": "Sessenta e quatro."
         },
         "page_num": 18,
         "images": [],
@@ -974,7 +973,7 @@
             "B": "SELECT DISTINCT Salario FROM EMPRESA AS E WHERE EXISTS (SELECT * FROM EMPRESA AS I \nWHERE I.Salario >= E.Salario)",
             "C": "SELECT DISTINCT Salario FROM EMPRESA AS E WHERE EXISTS (SELECT * FROM EMPRESA AS I \nWHERE I.Salario <= E.Salario)",
             "D": "SELECT DISTINCT Salario FROM EMPRESA AS E WHERE EXISTS (SELECT * FROM EMPRESA AS I \nWHERE I.Salario > E.Salario)",
-            "E": "SELECT DISTINCT Salario FROM EMPRESA AS E WHERE EXISTS (SELECT * FROM EMPRESA AS I \nWHERE I.Salario < E.Salario) \n \n \n \n \n \n \n \nint main (void){\nunsigned long int i;\nfor(i=0; i<6;i++)\nif (fork() >= 0)\ncontinue;\nelse break;\n}"
+            "E": "SELECT DISTINCT Salario FROM EMPRESA AS E WHERE EXISTS (SELECT * FROM EMPRESA AS I \nWHERE I.Salario < E.Salario)"
         },
         "page_num": 18,
         "images": [],
@@ -1283,11 +1282,9 @@
             "E": "Posicionamento global."
         },
         "page_num": 23,
-        "images": [
-            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2018/imgs/2018_questao_67_img_1.png"
-        ],
+        "images": [],
         "image_description": "",
-        "has_images": true,
+        "has_images": false,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,
@@ -1304,9 +1301,11 @@
             "E": "I, II, III e IV."
         },
         "page_num": 23,
-        "images": [],
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2018/imgs/2018_questao_68_img_1.png"
+        ],
         "image_description": "",
-        "has_images": false,
+        "has_images": true,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,

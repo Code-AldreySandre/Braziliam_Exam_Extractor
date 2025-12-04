@@ -814,17 +814,17 @@
         "numero": 42,
         "enunciado": "Assinale a alternativa que apresenta a expressão simplificada equivalente ao circuito \nlógico abaixo:",
         "alternativas": {
-            "A": "S = A B C",
-            "B": "S = A B C",
-            "C": "S = A B C",
-            "D": "S = A B C",
-            "E": "S = A B C"
+            "A": "S = Ā B C",
+            "B": "S = A B̄ C",
+            "C": "S = A B C̄",
+            "D": "S = Ā B C̄",
+            "E": "S = Ā B̄ C̄"
         },
         "page_num": 14,
         "images": [
             "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2019/imgs/2019_questao_42_img_1.png"
         ],
-        "image_description": "",
+        "image_description": "Dois ANDs em paralelo alimentam um OR com inversor na saída (NOR). Entradas: topo: A -> NOT -> AND1 (com B); baixo: C -> NOT -> AND2 (com B). As saídas dos dois ANDs entram em um OR e a saída do OR é invertida.",
         "has_images": true,
         "has_image_description": false,
         "tabelas": [],
@@ -937,11 +937,9 @@
             "E": "124,12."
         },
         "page_num": 16,
-        "images": [
-            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2019/imgs/2019_questao_48_img_1.png"
-        ],
+        "images": [],
         "image_description": "",
-        "has_images": true,
+        "has_images": false,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,
@@ -958,9 +956,11 @@
             "E": "1020 bytes."
         },
         "page_num": 16,
-        "images": [],
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2019/imgs/2019_questao_48_img_1.png"
+        ],
         "image_description": "",
-        "has_images": false,
+        "has_images": true,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,

@@ -204,47 +204,8 @@
         "image_description": "",
         "has_images": false,
         "has_image_description": false,
-        "tabelas": [
-            {
-                "page_num": 4,
-                "bbox": [
-                    177.3900006612142,
-                    490.39997482299805,
-                    425.48999786376953,
-                    553.9099731445312
-                ],
-                "data": [
-                    [
-                        "F",
-                        "F",
-                        "V"
-                    ],
-                    [
-                        "F",
-                        "V",
-                        "V"
-                    ],
-                    [
-                        "V",
-                        "F",
-                        "F"
-                    ],
-                    [
-                        "V",
-                        "V",
-                        "V"
-                    ]
-                ],
-                "headers": [
-                    "p",
-                    "q",
-                    "E(p,q)"
-                ],
-                "rows": 4,
-                "cols": 3
-            }
-        ],
-        "has_tabelas": true,
+        "tabelas": [],           
+        "has_tabelas": false,
         "subject": "MAT"
     },
     {
@@ -300,8 +261,47 @@
         "image_description": "",
         "has_images": false,
         "has_image_description": false,
-        "tabelas": [],
-        "has_tabelas": false,
+        "tabelas": [
+             {
+                "page_num": 4,
+                "bbox": [
+                    177.3900006612142,
+                    490.39997482299805,
+                    425.48999786376953,
+                    553.9099731445312
+                ],
+                "data": [
+                    [
+                        "F",
+                        "F",
+                        "V"
+                    ],
+                    [
+                        "F",
+                        "V",
+                        "V"
+                    ],
+                    [
+                        "V",
+                        "F",
+                        "F"
+                    ],
+                    [
+                        "V",
+                        "V",
+                        "V"
+                    ]
+                ],
+                "headers": [
+                    "p",
+                    "q",
+                    "E(p,q)"
+                ],
+                "rows": 4,
+                "cols": 3
+            }
+        ],
+        "has_tabelas": true,
         "subject": "MAT"
     },
     {
@@ -339,37 +339,8 @@
         "has_images": false,
         "has_image_description": false,
         "tabelas": [
-            {
-                "page_num": 5,
-                "bbox": [
-                    208.07000223795572,
-                    630.3957083565848,
-                    394.7799987792969,
-                    662.144269670759
-                ],
-                "data": [
-                    [
-                        "Nº famílias (ni)",
-                        "5",
-                        "6",
-                        "8",
-                        "4",
-                        "2"
-                    ]
-                ],
-                "headers": [
-                    "Nº filho (Xi)",
-                    "0",
-                    "1",
-                    "2",
-                    "3",
-                    "4"
-                ],
-                "rows": 1,
-                "cols": 6
-            }
         ],
-        "has_tabelas": true,
+        "has_tabelas": false,
         "subject": "MAT"
     },
     {
@@ -427,8 +398,38 @@
         "image_description": "",
         "has_images": false,
         "has_image_description": false,
-        "tabelas": [],
-        "has_tabelas": false,
+        "tabelas": [
+            {
+                "page_num": 5,
+                "bbox": [
+                    208.07000223795572,
+                    630.3957083565848,
+                    394.7799987792969,
+                    662.144269670759
+                ],
+                "data": [
+                    [
+                        "Nº famílias (ni)",
+                        "5",
+                        "6",
+                        "8",
+                        "4",
+                        "2"
+                    ]
+                ],
+                "headers": [
+                    "Nº filho (Xi)",
+                    "0",
+                    "1",
+                    "2",
+                    "3",
+                    "4"
+                ],
+                "rows": 1,
+                "cols": 6
+            }
+        ],
+        "has_tabelas": true,
         "subject": "MAT"
     },
     {
@@ -522,32 +523,8 @@
         "image_description": "",
         "has_images": false,
         "has_image_description": false,
-        "tabelas": [
-            {
-                "page_num": 7,
-                "bbox": [
-                    48.48553818922777,
-                    611.6859741210938,
-                    554.1533531775841,
-                    635.949951171875
-                ],
-                "data": [
-                    [
-                        "representação sem sinal e em complemento de 2, respectivamente?",
-                        "",
-                        ""
-                    ]
-                ],
-                "headers": [
-                    "QUESTÃO 27 –",
-                    "Quais são os valores em decimal do binário (8 bits) 10011001, considerando a",
-                    ""
-                ],
-                "rows": 1,
-                "cols": 3
-            }
-        ],
-        "has_tabelas": true,
+        "tabelas": [],
+        "has_tabelas": false,
         "subject": "FumComp"
     },
     {
@@ -622,60 +599,8 @@
         "image_description": "",
         "has_images": false,
         "has_image_description": false,
-        "tabelas": [
-            {
-                "page_num": 8,
-                "bbox": [
-                    48.7139995098114,
-                    47.77996826171875,
-                    553.9254760742188,
-                    72.260009765625
-                ],
-                "data": [
-                    [
-                        "para a notação polonesa?",
-                        "",
-                        ""
-                    ]
-                ],
-                "headers": [
-                    "QUESTÃO 28 –",
-                    "Qual é o resultado da seguinte fórmula Infixo A+B*(C-D*(E-F)-G*H)-I*3 convertida",
-                    ""
-                ],
-                "rows": 1,
-                "cols": 3
-            },
-            {
-                "page_num": 8,
-                "bbox": [
-                    48.7139995098114,
-                    170.92999267578125,
-                    553.9254760742188,
-                    207.42999267578125
-                ],
-                "data": [
-                    [
-                        "reduzir esse tempo para 20 ns adicionando no cache. Qual a velocidade do cache (tempo de acesso)",
-                        "",
-                        ""
-                    ],
-                    [
-                        "se pudermos esperar uma probabilidade de 90% de acerto?",
-                        "",
-                        ""
-                    ]
-                ],
-                "headers": [
-                    "QUESTÃO 29 –",
-                    "O computador tem um tempo de acesso à memória principal de 60 ns. Queremos",
-                    ""
-                ],
-                "rows": 2,
-                "cols": 3
-            }
-        ],
-        "has_tabelas": true,
+        "tabelas": [],
+        "has_tabelas": false,
         "subject": "FumComp"
     },
     {
@@ -709,10 +634,10 @@
         },
         "page_num": 8,
         "images": [
-            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2023/imgs/2023_questao_30_img_1.png"
+            
         ],
         "image_description": "",
-        "has_images": true,
+        "has_images": false,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,
@@ -729,9 +654,11 @@
             "E": "4"
         },
         "page_num": 8,
-        "images": [],
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2023/imgs/2023_questao_31_img_1.png"
+        ],
         "image_description": "",
-        "has_images": false,
+        "has_images": true,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,
@@ -1155,7 +1082,27 @@
         "image_description": "",
         "has_images": false,
         "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "TecComp"
+    },
+    {
+        "numero": 54,
+        "enunciado": "Seja o alfabeto A = { b, k, z }. Expressões regulares sobre A são definidas (da \nforma habitual) como cadeias (strings) contendo símbolos do alfabeto dado pela união de A com o \nconjunto { (,), *, | }. Assim: \n \n () e e, as quais denotam respectivamente a linguagem vazia e a linguagem que contém apenas \na cadeia vazia. \n Cada símbolo do alfabeto é uma expressão regular, denotando a linguagem formada pelo símbolo. \n Dadas expressões regulares R, R1 e R2, notamos com R*, (R1 | R2) e R1 R2 as expressões \nregulares, representando, respectivamente, as operações de Estrela de Kleene (repetição), \nEscolha e Concatenação. \n \nA notação R? é usada como abreviatura para (R | e), marcando que R é opcional. Sejam os Tokens \nde uma certa linguagem definidos pelas expressões regulares sobre A a seguir: \n \nToken \nExpressão Regular \nT1 \nk? b? z z* k \nT2 \nz? k? b b* z \nT3 \nb? z? k k* b \n \nSeja um analisador léxico que reconhece os tokens acima, procurando sempre casar a maior parte \npossível da entrada (maior prefixo possível). Caso a cadeia kkbzkbbkkb seja dada como entrada \nao analisador léxico, qual será a sequência de tokens devolvida por ele?",
+        "alternativas": {
+            "A": "T1 T3 T2 T3.",
+            "B": "T1 T1 T3.",
+            "C": "T2 T3.",
+            "D": "T3 T2 T3.",
+            "E": "T3 T3 T3."
+        },
+        "page_num": 15,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
         "tabelas": [
+
             {
                 "page_num": 15,
                 "bbox": [
@@ -1185,26 +1132,8 @@
                 "rows": 3,
                 "cols": 2
             }
+        
         ],
-        "has_tabelas": true,
-        "subject": "TecComp"
-    },
-    {
-        "numero": 54,
-        "enunciado": "Seja o alfabeto A = { b, k, z }. Expressões regulares sobre A são definidas (da \nforma habitual) como cadeias (strings) contendo símbolos do alfabeto dado pela união de A com o \nconjunto { (,), *, | }. Assim: \n \n () e e, as quais denotam respectivamente a linguagem vazia e a linguagem que contém apenas \na cadeia vazia. \n Cada símbolo do alfabeto é uma expressão regular, denotando a linguagem formada pelo símbolo. \n Dadas expressões regulares R, R1 e R2, notamos com R*, (R1 | R2) e R1 R2 as expressões \nregulares, representando, respectivamente, as operações de Estrela de Kleene (repetição), \nEscolha e Concatenação. \n \nA notação R? é usada como abreviatura para (R | e), marcando que R é opcional. Sejam os Tokens \nde uma certa linguagem definidos pelas expressões regulares sobre A a seguir: \n \nToken \nExpressão Regular \nT1 \nk? b? z z* k \nT2 \nz? k? b b* z \nT3 \nb? z? k k* b \n \nSeja um analisador léxico que reconhece os tokens acima, procurando sempre casar a maior parte \npossível da entrada (maior prefixo possível). Caso a cadeia kkbzkbbkkb seja dada como entrada \nao analisador léxico, qual será a sequência de tokens devolvida por ele?",
-        "alternativas": {
-            "A": "T1 T3 T2 T3.",
-            "B": "T1 T1 T3.",
-            "C": "T2 T3.",
-            "D": "T3 T2 T3.",
-            "E": "T3 T3 T3."
-        },
-        "page_num": 15,
-        "images": [],
-        "image_description": "",
-        "has_images": false,
-        "has_image_description": false,
-        "tabelas": [],
         "has_tabelas": false,
         "subject": "TecComp"
     },

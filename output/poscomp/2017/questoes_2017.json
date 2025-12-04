@@ -1,7 +1,7 @@
 [
     {
         "numero": 1,
-        "enunciado": "Sendo F = [(1,1,-1)], a projeção ortogonal de (2,4,1) sobre o subespaço ortogonal \nde F é:",
+        "enunciado": "Sendo F = [(1,1,-1)], a projeção ortogonal de (2,4,1) sobre o subespaço ortogonal de F é:",
         "alternativas": {
             "A": "(1,2,3)",
             "B": "(1/3, 7/3, 8/3)",
@@ -485,11 +485,9 @@
             "E": "98, 92, 64, 46, 44, 36, 33, 30, 26, 12"
         },
         "page_num": 8,
-        "images": [
-            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2017/imgs/2017_questao_26_img_1.png"
-        ],
+        "images": [],
         "image_description": "",
-        "has_images": true,
+        "has_images": false,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,
@@ -506,9 +504,11 @@
             "E": "i: 3 j: 1 k:4"
         },
         "page_num": 8,
-        "images": [],
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2017/imgs/2017_questao_26_img_1.png"
+        ],
         "image_description": "",
-        "has_images": false,
+        "has_images": true,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,
@@ -556,7 +556,7 @@
     },
     {
         "numero": 30,
-        "enunciado": "Um dos erros mais comuns que pode ocorrer durante a avaliação de uma expressão \naritmética em um programa é quando o resultado de uma operação não pode ser representado na \ncélula de memória para o qual ele foi alocado. Esse erro é chamado de transbordamento \n(_____________) e transbordamento negativo (_____________), dependendo se o resultado é muito \ngrande ou muito pequeno. \n \nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
+        "enunciado": "Um dos erros mais comuns que pode ocorrer durante a avaliação de uma expressão aritmética em um programa é quando o resultado de uma operação não pode ser representado na célula de memória para o qual ele foi alocado. Esse erro é chamado de transbordamento (_____________) e transbordamento negativo (_____________), dependendo se o resultado é muito grande ou muito pequeno. \n \nAssinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
         "alternativas": {
             "A": "big error – small error",
             "B": "coerção – sobrecarga",
@@ -575,7 +575,7 @@
     },
     {
         "numero": 31,
-        "enunciado": "Quando uma expressão contém duas ocorrências adjacentes de operadores com o \nmesmo nível de precedência, a questão sobre qual deles é avaliado primeiro responde-se pelas regras \nde:",
+        "enunciado": "Quando uma expressão contém duas ocorrências adjacentes de operadores com o mesmo nível de precedência, a questão sobre qual deles é avaliado primeiro responde-se pelas regras \nde:",
         "alternativas": {
             "A": "Associatividade.",
             "B": "Expressões condicionais.",
@@ -584,11 +584,9 @@
             "E": "Coerção."
         },
         "page_num": 10,
-        "images": [
-            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2017/imgs/2017_questao_31_img_1.png"
-        ],
+        "images": [],
         "image_description": "",
-        "has_images": true,
+        "has_images": false,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,
@@ -605,9 +603,11 @@
             "E": "matriz de vértices e lista de conexões."
         },
         "page_num": 10,
-        "images": [],
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2017/imgs/2017_questao_32_img_1.png"
+        ],
         "image_description": "",
-        "has_images": false,
+        "has_images": true,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,
@@ -820,6 +820,25 @@
         "image_description": "",
         "has_images": false,
         "has_image_description": false,
+        "tabelas": [],
+        "has_tabelas": false,
+        "subject": "FumComp"
+    },
+    {
+        "numero": 44,
+        "enunciado": "Considere que um processador tenha 16 bits de endereçamento de byte. Sua cache \npossui mapeamento direto com uma capacidade de 128 palavras e blocos de 8 palavras. O endereço \nse divide em campos para acesso à cache de acordo com a seguinte representação: \n \nEtiqueta \ni \nÍndice \nii \nPalavra dentro do bloco \niii \nByte dentro da palavra \niv \n \nO número de bits de cada um dos campos acima, ou seja, os valores de i, ii, iii e iv são, \nrespectivamente:",
+        "alternativas": {
+            "A": "12, 6, 5 e 3",
+            "B": "8, 4, 3 e 1",
+            "C": "8, 6, 5 e 3",
+            "D": "12, 4, 3 e 1",
+            "E": "12, 6, 3 e 1"
+        },
+        "page_num": 14,
+        "images": [],
+        "image_description": "",
+        "has_images": false,
+        "has_image_description": false,
         "tabelas": [
             {
                 "page_num": 14,
@@ -871,25 +890,6 @@
         "subject": "FumComp"
     },
     {
-        "numero": 44,
-        "enunciado": "Considere que um processador tenha 16 bits de endereçamento de byte. Sua cache \npossui mapeamento direto com uma capacidade de 128 palavras e blocos de 8 palavras. O endereço \nse divide em campos para acesso à cache de acordo com a seguinte representação: \n \nEtiqueta \ni \nÍndice \nii \nPalavra dentro do bloco \niii \nByte dentro da palavra \niv \n \nO número de bits de cada um dos campos acima, ou seja, os valores de i, ii, iii e iv são, \nrespectivamente:",
-        "alternativas": {
-            "A": "12, 6, 5 e 3",
-            "B": "8, 4, 3 e 1",
-            "C": "8, 6, 5 e 3",
-            "D": "12, 4, 3 e 1",
-            "E": "12, 6, 3 e 1"
-        },
-        "page_num": 14,
-        "images": [],
-        "image_description": "",
-        "has_images": false,
-        "has_image_description": false,
-        "tabelas": [],
-        "has_tabelas": false,
-        "subject": "FumComp"
-    },
-    {
         "numero": 45,
         "enunciado": "Em um computador com tamanho de quadro de memória de 1024 bytes, o sistema \noperacional aloca 1 página de memória virtual para armazenar a matriz M do código da Figura 1 \n(linguagem C). A execução desse código resultará em quantas faltas de páginas (page faults)?",
         "alternativas": {
@@ -919,13 +919,13 @@
             "B": "2 bytes",
             "C": "512 bytes",
             "D": "2048 bytes",
-            "E": "1 setor \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nchar M[512][1024]; \nfor (j=0; j<1024; j++) \n for (i=0; i<512; i++) \nFigura 1"
+            "E": "1 setor"
         },
         "page_num": 15,
         "images": [],
-        "image_description": "",
+        "image_description": "char M[512][1024]; \nfor (j=0; j<1024; j++) \n for (i=0; i<512; i++) \nFigura 1",
         "has_images": false,
-        "has_image_description": false,
+        "has_image_description": true,
         "tabelas": [],
         "has_tabelas": false,
         "subject": "FumComp"
@@ -993,19 +993,19 @@
     },
     {
         "numero": 50,
-        "enunciado": "Analise o código a seguir: \n \n \n \n \n \n \n \n \n \n \n \nAo executar esse programa, o processo criado possuirá quantos fluxos de execução (threads) no \ninstante em que finalizar o laço for(;;)?",
+        "enunciado": "Analise o código a seguir: \nAo executar esse programa, o processo criado possuirá quantos fluxos de execução (threads) no \ninstante em que finalizar o laço for(;;)?",
         "alternativas": {
             "A": "Um.",
             "B": "Dois.",
             "C": "Nove.",
             "D": "Dez.",
-            "E": "Onze. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n… \nvoid thread (void *ptr){ while(1); } \n \nint main(){ \n int i; pthread_t tid[10]; \n for(i=0;i<10;i++) \n pthread_create (&tid[i], NULL, (void *) thread, NULL); \n getchar(); \n}"
+            "E": "Onze."
         },
         "page_num": 17,
         "images": [],
-        "image_description": "",
+        "image_description": "… \nvoid thread (void *ptr){ while(1); } \n \nint main(){ \n int i; pthread_t tid[10]; \n for(i=0;i<10;i++) \n pthread_create (&tid[i], NULL, (void *) thread, NULL); \n getchar(); \n}",
         "has_images": false,
-        "has_image_description": false,
+        "has_image_description": true,
         "tabelas": [],
         "has_tabelas": false,
         "subject": "FumComp"

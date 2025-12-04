@@ -568,11 +568,9 @@
             "E": "Aproximação de entropia."
         },
         "page_num": 8,
-        "images": [
-            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2022/imgs/2022_questao_26_img_1.png"
-        ],
+        "images": [],
         "image_description": "",
-        "has_images": true,
+        "has_images": false,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,
@@ -589,9 +587,11 @@
             "E": "Quando uma instância da classe “Mesa” é apagada, a(s) instância(s) que existir(em) de classe \n“Cadeira” permanece(m)."
         },
         "page_num": 8,
-        "images": [],
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2022/imgs/2022_questao_27_img_1.png"
+        ],
         "image_description": "",
-        "has_images": false,
+        "has_images": true,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,
@@ -794,9 +794,11 @@
             "E": "F – V – V – V."
         },
         "page_num": 11,
-        "images": [],
+        "images": [
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2022/imgs/2022_questao_39_img_1.png"
+        ],
         "image_description": "",
-        "has_images": false,
+        "has_images": true,
         "has_image_description": false,
         "tabelas": [],
         "has_tabelas": false,
@@ -814,8 +816,7 @@
         },
         "page_num": 12,
         "images": [
-            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2022/imgs/2022_questao_39_img_1.png",
-            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2022/imgs/2022_questao_39_img_2.jpeg"
+            "/home/jeancarloscc/Documents/projects/Extrator_de_Prova_Poscomp/output/poscomp/2022/imgs/2022_questao_40_img_2.jpeg"
         ],
         "image_description": "",
         "has_images": true,
@@ -942,7 +943,7 @@
     },
     {
         "numero": 46,
-        "enunciado": "O programa (em linguagem C) abaixo executa em um sistema operacional da família \nUNIX. Considere que todas as rotinas invocadas no programa executam sem erro. Assinale a \nalternativa que indica o resultado impresso na tela pelo programa.",
+        "enunciado": "O programa (em linguagem C) abaixo executa em um sistema operacional da família \nUNIX. Considere que todas as rotinas invocadas no programa executam sem erro. Assinale a \nalternativa que indica o resultado impresso na tela pelo programa. \nsigned int i; \nint main(void){ \n if (fork() > 0) \n i++; \n else \n i++; \n \n i++; \n printf(\"%d \", i); \n}",
         "alternativas": {
             "A": "1 1",
             "B": "2 2",
@@ -986,7 +987,7 @@
             "B": "As linhas da memória servem para referenciar os dados que são armazenados na memória e fazem \numa referência direta ao barramento que está em uso. Utilizado pelo acesso dos dados do disco \nate a memória.",
             "C": "As linhas de endereço são usadas para designar a origem ou o destino dos dados no barramento \nde dados. Além do mais, as linhas de endereço geralmente também são usadas para endereçar \nportas de E/S.",
             "D": "As linhas de controle são usadas para controlar o acesso e o uso das linhas de dados e endereço. \nComo as linhas de dados e endereço são compartilhadas por todos os componentes, é preciso haver \num meio de controlar seu uso.",
-            "E": "Todas as alternativas estão corretas. \nsigned int i; \nint main(void){ \n if (fork() > 0) \n i++; \n else \n i++; \n \n i++; \n printf(\"%d \", i); \n}"
+            "E": "Todas as alternativas estão corretas."
         },
         "page_num": 14,
         "images": [],
