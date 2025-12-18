@@ -1,12 +1,11 @@
-import json
 import logging
 import re
 from pathlib import Path
 from typing import Dict, List, Optional
-
 import fitz
+import json
 
-# Use absolute import to avoid issues when the top-level script is executed
+
 from poscomp.extrator.models import Questao, Tabela, normalizar_espacos
 
 LOGGER = logging.getLogger(__name__)
@@ -56,6 +55,60 @@ class BaseExtractor:
         for letra, texto_alt in self._alternativa_pattern.findall(texto_questao):
             alternativas[letra] = texto_alt.strip()
         return alternativas
+
+    def _get_questao_bbox(self, pagina: fitz.Page, start_match: re.Match, end_match: Optional[re.Match] = None) -> Optional[List[float]]:
+        """Calcula o BBox de uma questão usando as coordenadas do texto."""
+        try:
+            # O match.span() retorna a posição do texto no output de get_text("text")
+            # Precisa-se mapear isso para as coordenadas do PDF.
+
+            # 1. Obter o BBox do texto inicial (número da questão)
+            start_pos = start_match.start()
+            end_pos_num = start_match.end()
+
+            # Encontrar o BBox do texto correspondente ao match inicial
+            start_rect = pagina.search_for(pagina.get_text("text")[start_pos:end_pos_num])
+            if start_rect:
+                start_rect = [start_rect[0]] # Pega apenas o primeiro retângulo
+            if not start_rect:
+                return None
+            
+            # O BBox inicial é o do número da questão
+            x0, y0, _, _ = start_rect[0]
+
+            # 2. Obter o BBox do texto final (fim da última alternativa ou antes da próxima questão)
+            if end_match:
+                # Se houver um match para a próxima questão, o fim é o início dela
+                end_pos = end_match.start()
+            else:
+                # Se for a última questão da página, o fim é o final da página
+                end_pos = len(pagina.get_text("text"))
+
+            # O texto completo da questão
+            questao_text = pagina.get_text("text")[start_pos:end_pos]
+            
+            # Encontrar o BBox do texto completo da questão
+            # search_for retorna uma lista de retângulos (fitz.Rect)
+            full_rects = pagina.search_for(questao_text)
+            
+            if not full_rects:
+                # Fallback: usar apenas o BBox do número da questão e o final da página
+                x1 = pagina.rect.width
+                y1 = pagina.rect.height
+                return [x0, y0, x1, y1]
+
+            # Combinar todos os retângulos encontrados para obter o BBox total da questão
+            # O BBox total é o menor retângulo que contém todos os retângulos de texto
+            full_bbox = fitz.Rect()
+            for rect in full_rects:
+                full_bbox.include_rect(rect)
+            
+            # O BBox final é [x0, y0, x1, y1]
+            return list(full_bbox)
+
+        except Exception as e:
+            LOGGER.warning(f"Erro ao calcular BBox da questão: {e}")
+            return None
 
     def _extrair_tabelas_da_pagina(self, pagina: fitz.Page, pagina_num: int) -> List[Tabela]:
         """Extrai tabelas de uma página usando PyMuPDF."""
@@ -118,6 +171,38 @@ class BaseExtractor:
 
         return tabelas
 
+    def _encontrar_questao_mais_proxima(self, bbox_alvo: List[float], questoes_pag: List[Questao]) -> Optional[Questao]:
+        """Encontra a questão mais próxima de um BBox alvo (tabela ou imagem)."""
+        if not questoes_pag:
+            return None
+
+        bbox_alvo_rect = fitz.Rect(bbox_alvo)
+        min_dist = float('inf')
+        questao_mais_proxima = None
+
+        for questao in questoes_pag:
+            if not questao.bbox:
+                continue
+
+            questao_rect = fitz.Rect(questao.bbox)
+
+            # Calcula a distância vertical entre o topo do alvo e o topo da questão
+            # A distância vertical é a métrica mais importante para associação
+            dist_vertical = abs(bbox_alvo_rect.y0 - questao_rect.y0)
+
+            # Heurística: Se o alvo (tabela/imagem) estiver contido na questão, a distância é 0
+            if questao_rect.contains(bbox_alvo_rect):
+                dist_vertical = 0
+
+            # Prioriza a questão que começa mais próxima do topo do alvo
+            if dist_vertical < min_dist:
+                min_dist = dist_vertical
+                questao_mais_proxima = questao
+            
+            # Se a distância for a mesma, mantém a ordem do PDF (que já está ordenada)
+
+        return questao_mais_proxima
+
     def _associar_tabelas_a_questoes(self, questoes: List[Questao]) -> None:
         """Associa tabelas às questões baseado na proximidade na página."""
         questoes_por_pagina: Dict[int, List[Questao]] = {}
@@ -139,25 +224,26 @@ class BaseExtractor:
 
             # Associa cada tabela à questão mais próxima
             for tabela in tabelas:
-                # Por simplicidade, associa à primeira questão da página
-                # Pode ser melhorado usando coordenadas para encontrar a questão mais próxima
-                questao_mais_proxima = questoes_pag[0] if questoes_pag else None
+                # Associa a tabela à questão mais próxima usando o BBox
+                questao_mais_proxima = self._encontrar_questao_mais_proxima(
+                    tabela.bbox, questoes_pag)
 
                 if questao_mais_proxima:
                     questao_mais_proxima.tabelas.append(tabela)
                     LOGGER.debug(
-                        f"Tabela associada à questão {questao_mais_proxima.numero}")
+                        f"Tabela associada à questão {questao_mais_proxima.numero} (BBox: {tabela.bbox})")
 
     def extrair_questoes_com_paginas(self) -> List[Questao]:
         questoes: List[Questao] = []
 
         for i, texto in enumerate(self.texto_paginas):
             pagina_num = i + 1
-            matches = self._questao_pattern.finditer(texto)
+            pagina = self._doc[i]
+            matches = list(self._questao_pattern.finditer(texto))
             if not matches:
                 continue
 
-            for match in matches:
+            for idx, match in enumerate(matches):
                 try:
                     groups = match.groups()
                     if len(groups) == 3:  # Formato antigo: full, num, texto
@@ -176,8 +262,12 @@ class BaseExtractor:
 
                 alternativas = self._parse_alternativas(texto_questao)
 
+                # Determinar o BBox da questão
+                next_match = matches[idx + 1] if idx + 1 < len(matches) else None
+                bbox = self._get_questao_bbox(pagina, match, next_match)
+
                 questao = Questao(numero=numero, enunciado=enunciado,
-                                  alternativas=alternativas, page_num=pagina_num)
+                                  alternativas=alternativas, page_num=pagina_num, bbox=bbox)
                 questao.subject = self._define_nicho(numero)
 
                 questoes.append(questao)
@@ -227,23 +317,19 @@ class BaseExtractor:
                 image_bytes = base_im["image"]
                 image_ext = base_im.get("ext", "png")
 
-                # Encontra a questão mais próxima (usando ordem do PDF como heurística)
-                # Se há mais de uma questão na página, divide as imagens entre elas
-                num_questoes = len(questoes_pag)
-                if num_questoes > 0:
-                    # Calcula o índice da questão baseado na posição vertical da imagem
-                    pos_relativa = (bbox.y0 / pagina.rect.height)  # 0 a 1
-                    idx_questao = min(
-                        int(pos_relativa * num_questoes), num_questoes - 1)
-                    questao = questoes_pag[idx_questao]
+                # Encontra a questão mais próxima usando o BBox
+                bbox_list = list(bbox)
+                questao = self._encontrar_questao_mais_proxima(
+                    bbox_list, questoes_pag)
 
+                if questao:
                     # Salva a imagem associada à questão
                     img_name = f"{self.prova_nome}_questao_{questao.numero:02d}_img_{len(questao.images)+1}.{image_ext}"
                     img_path = self.output_img_folder / img_name
                     img_path.write_bytes(image_bytes)
                     questao.images.append(str(img_path))
                     LOGGER.debug(
-                        f"Imagem {img_name} associada à questão {questao.numero} (y={bbox.y0:.1f})")
+                        f"Imagem {img_name} associada à questão {questao.numero} (BBox: {bbox_list})")
 
                     # Não preencher descrição automática; deixar campo vazio
                     # para ser preenchido manualmente posteriormente.

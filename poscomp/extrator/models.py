@@ -1,6 +1,6 @@
-from dataclasses import dataclass, field
 from typing import Dict, List, Optional, Any
 import re
+from dataclasses import dataclass, field
 
 
 def normalizar_espacos(texto: str) -> str:
@@ -65,6 +65,7 @@ class Questao:
     enunciado: str
     alternativas: Dict[str, str]
     page_num: int
+    bbox: Optional[List[float]] = None  # [x0, y0, x1, y1] - coordenadas da questão
     images: List[str] = field(default_factory=list)
     tabelas: List[Tabela] = field(default_factory=list)
     subject: Optional[str] = None
@@ -86,6 +87,7 @@ class Questao:
             "enunciado": enunciado_limpo,
             "alternativas": alternativas_limpas,
             "page_num": self.page_num,
+            "bbox": self.bbox,
             "images": self.images,
             "image_description": self.image_description,
             "has_images": bool(self.images),
