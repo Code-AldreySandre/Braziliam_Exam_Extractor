@@ -27,7 +27,6 @@ def _import_extractors() -> Dict[str, type]:
     """
     mapping = {}
     try:
-        # primeira tentativa: package organizado (extrator.poscomp etc.)
         from extrator.poscomp import PoscompExtractor  # type: ignore
         from extrator.enem import EnemExtractor  # type: ignore
         from extrator.enade import EnadeExtractor  # type: ignore
@@ -40,7 +39,6 @@ def _import_extractors() -> Dict[str, type]:
         LOGGER.debug(
             "Fallback: importando classes diretamente de extrator_poscomp")
 
-    # fallback para script único `extrator_poscomp.py` na raiz
     try:
         from extrator_poscomp import PoscompExtractor, EnemExtractor, EnadeExtractor  # type: ignore
 
@@ -92,7 +90,6 @@ def run_extract_command(args):
 
     pdf_path = args.pdf or str(resolve_default_pdf(args.prova, args.exam))
 
-    # Pasta de imagens: se fornecida usa a fornecida, caso contrário usa o padrão por exame/ano
     if args.out_imgs:
         out_imgs = Path(args.out_imgs)
         ensure_dir(out_imgs)
@@ -189,7 +186,6 @@ def run_from_cli(argv=None):
     subparsers = parser.add_subparsers(
         dest='command', help='Comandos disponíveis')
 
-    # Comando padrão: extrair uma prova específica
     extract_parser = subparsers.add_parser(
         'extract', help='Extrair uma prova específica')
     extract_parser.add_argument("--exam", choices=["poscomp", "enem", "enade"], default="poscomp",
@@ -205,7 +201,6 @@ def run_from_cli(argv=None):
     extract_parser.add_argument("--verbose", action="store_true",
                                 help="Ativa logs detalhados")
 
-    # Comando para extrair tudo
     batch_parser = subparsers.add_parser(
         'extract-all', help='Extrair todas as provas disponíveis')
     batch_parser.add_argument("--exam", default=None,
@@ -215,14 +210,11 @@ def run_from_cli(argv=None):
     batch_parser.add_argument("--continue-on-error", action="store_true",
                               help="Continua processamento mesmo se uma prova falhar")
 
-    # Comando para listar provas disponíveis
     list_parser = subparsers.add_parser(
         'list', help='Listar provas disponíveis')
     list_parser.add_argument("--exam", default=None,
                              help="Filtrar por exame específico (opcional)")
 
-    # Para compatibilidade com versão anterior (sem subcomandos)
-    # Se não há subcomando, assume 'extract'
     parser.add_argument("--exam", choices=["poscomp", "enem", "enade"], default="poscomp",
                         help="Tipo de prova a extrair")
     parser.add_argument("--prova", default="2022",
@@ -239,7 +231,6 @@ def run_from_cli(argv=None):
     args = parser.parse_args(argv)
     configure_logging(args.verbose)
 
-    # Se não há comando, assume extract (compatibilidade)
     if not hasattr(args, 'command') or args.command is None:
         args.command = 'extract'
 
@@ -247,11 +238,9 @@ def run_from_cli(argv=None):
         run_list_command(args)
     elif args.command == 'extract-all':
         run_extract_all_command(args)
-    else:  # 'extract' ou compatibilidade
+    else:
         run_extract_command(args)
 
-    # Observação: anteriormente havia um bloco redundante aqui que re-importava
-    # os extractors e recalculava pdf_path — removido porque era duplicado e
-    # poderia causar efeitos colaterais após o dispatch do comando.
+
 if __name__ == "__main__":
     run_from_cli()

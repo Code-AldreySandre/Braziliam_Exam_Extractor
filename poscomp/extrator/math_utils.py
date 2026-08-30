@@ -22,9 +22,7 @@ def _normalize_unicode_operators(s: str) -> str:
     s = s.replace("÷", "\\div ")
     return s
 
-
 def _convert_sqrt(s: str) -> str:
-    # Replace occurrences like √3 or √(x+1) or sqrt(x) -> \sqrt{...}
     s = re.sub(r"√\s*\(([^)]+)\)", r"\\sqrt{\1}", s)
     s = re.sub(r"√\s*([0-9a-zA-Zα-ωΑ-Ω]+)", r"\\sqrt{\1}", s)
     s = re.sub(r"sqrt\s*\(([^)]+)\)", r"\\sqrt{\1}", s, flags=re.IGNORECASE)
@@ -32,19 +30,15 @@ def _convert_sqrt(s: str) -> str:
 
 
 def _convert_trig_and_funcs(s: str) -> str:
-    # sen (pt-br) -> \sin, tg -> \tan, etc.
     s = re.sub(r"\bsen\b", r"\\sin", s, flags=re.IGNORECASE)
     s = re.sub(r"\btg\b", r"\\tan", s, flags=re.IGNORECASE)
     s = re.sub(r"\bln\b", r"\\ln", s, flags=re.IGNORECASE)
     s = re.sub(r"\bsqrt\b", r"\\sqrt", s, flags=re.IGNORECASE)
     return s
 
-
 def _convert_bracketed_vectors(s: str) -> str:
-    # Converte colunas/vetores escritos com quebras de linha dentro de [...] em pmatrix
     def repl(match: re.Match) -> str:
         inner = match.group(1).strip()
-        # Linhas podem estar separadas por quebras de linha ou por espaços; normaliza
         rows = [r.strip() for r in re.split(r"\n+", inner) if r.strip()]
         rows_latex = " \\\\ ".join(rows)
         return "\\begin{pmatrix}" + rows_latex + "\\end{pmatrix}"
@@ -64,7 +58,6 @@ def detect_math_spans(text: str) -> List[str]:
         return []
 
     math_spans = []
-    # caracteres que tipicamente indicam expressão matemática
     math_chars = set("0123456789=+-*/^√×÷<>%°.,()[]{}|ℝ→∞∑∫√πθλΔΣ")
     lines = re.split(r"\n+", text)
 
@@ -73,7 +66,6 @@ def detect_math_spans(text: str) -> List[str]:
             math_spans.append(line.strip())
             continue
 
-        # procura por palavras-chave matemáticas
         for kw in MATH_KEYWORDS:
             if re.search(rf"\b{kw}\b", line, flags=re.IGNORECASE):
                 math_spans.append(line.strip())
@@ -97,11 +89,9 @@ def convert_to_latex(span: str) -> str:
     s = _convert_sqrt(s)
     s = _convert_trig_and_funcs(s)
 
-    # Remove espaços duplos
     s = re.sub(r"\s{2,}", " ", s)
-    # Substituições rápidas para formatação LaTeX mínima
     s = s.replace("^", "^{")
-    # Se inserimos um ^, fechamos no final da expressão (heurística conservadora)
+
     if "^{" in s and "}" not in s:
         s = s + "}"
 
@@ -123,7 +113,6 @@ def extract_math_from_text(text: str) -> Tuple[List[str], List[str]]:
         if latex:
             latex_list.append(latex)
 
-        # coleta símbolos únicos simples
         for ch in span:
             if ch in "±√×÷∈∉→°∞∑∫πθλΔΣ":
                 symbols.add(ch)

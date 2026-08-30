@@ -50,8 +50,6 @@ def default_output_json_name(prova: str) -> str:
     Returns:
         O caminho padrão para o arquivo JSON no diretório configurado
     """
-    # Mantém compatibilidade: retorna o caminho padrão para JSON com base em prova e exam
-    # Nota: preferir usar `default_output_json_name_for(exam, prova)` com ambos os parâmetros.
     ensure_dir(config.OUTPUT_DIR)
     return str(config.OUTPUT_DIR / f"{config.JSON_PREFIX}_{prova}.json")
 
@@ -146,4 +144,3 @@ def get_available_provas_for_exam(exam: str) -> List[str]:
             provas.append(prova)
 
     return sorted(provas)
-    # nota: retorno extra removido (inacessível e referenciava variável inexistente)
